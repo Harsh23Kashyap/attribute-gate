@@ -1,0 +1,8 @@
+{
+  "module": "corpus_colorsys",
+  "arm": "coverage-first",
+  "files": {
+    "predictions.json": "bb5ebe1ffce954f8dfec614107c044429e82b3a305ca8c392b202eee69fe4d0f",
+    "queries.json": "d9ab8241abb9fe890746afa32424f41a6d3b402c5ee0a83d1691578369d6c283"
+  }
+}

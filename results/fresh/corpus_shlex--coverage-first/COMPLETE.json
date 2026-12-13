@@ -1,0 +1,8 @@
+{
+  "module": "corpus_shlex",
+  "arm": "coverage-first",
+  "files": {
+    "predictions.json": "422124bd2f15fb1dac31a723b96399737d00d335ce6983719e74284cce40f9a1",
+    "queries.json": "bed66a4d0d9fbe2d270be0ab8677d2fe4aeb9659b6d843878cfc8bf4552349e0"
+  }
+}

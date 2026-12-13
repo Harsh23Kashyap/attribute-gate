@@ -1,0 +1,366 @@
+[2026-12-13 14:41:13,099 get_definitions_to_runtime_terms_mappings.py get_definitions_to_runtime_terms_mappings():97]ERROR: Cannot match unwrapped runtime function corpus_statistics._normal_dist_inv_cdf to a named function definition!
+[2026-12-13 14:41:13,099 get_definitions_to_runtime_terms_mappings.py get_definitions_to_runtime_terms_mappings():97]ERROR: Cannot match unwrapped runtime function corpus_statistics.NormalDist.from_samples to a named function definition!
+[2026-12-13 14:41:13,099 get_definitions_to_runtime_terms_mappings.py get_definitions_to_runtime_terms_mappings():97]ERROR: Cannot match unwrapped runtime function corpus_statistics.NormalDist.mean to a named function definition!
+[2026-12-13 14:41:13,099 get_definitions_to_runtime_terms_mappings.py get_definitions_to_runtime_terms_mappings():97]ERROR: Cannot match unwrapped runtime function corpus_statistics.NormalDist.median to a named function definition!
+[2026-12-13 14:41:13,099 get_definitions_to_runtime_terms_mappings.py get_definitions_to_runtime_terms_mappings():97]ERROR: Cannot match unwrapped runtime function corpus_statistics.NormalDist.mode to a named function definition!
+[2026-12-13 14:41:13,099 get_definitions_to_runtime_terms_mappings.py get_definitions_to_runtime_terms_mappings():97]ERROR: Cannot match unwrapped runtime function corpus_statistics.NormalDist.stdev to a named function definition!
+[2026-12-13 14:41:13,099 get_definitions_to_runtime_terms_mappings.py get_definitions_to_runtime_terms_mappings():97]ERROR: Cannot match unwrapped runtime function corpus_statistics.NormalDist.variance to a named function definition!
+[2026-12-13 14:41:13,139 client.py get_class_definition_without_resolving_typing_self():902]ERROR: typing.Protocol is not actually a class. Returning empty class definition.
+[2026-12-13 14:41:13,148 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,148 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,148 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,148 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,148 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,148 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,148 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,148 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,148 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,148 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,149 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,151 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,151 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():127]WARNING: {<class 'object'>}
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'object'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():127]WARNING: {<class '_random.Random'>, <class 'itertools.groupby'>, <class '_frozen_importlib.BuiltinImporter'>, <class 'numbers.Number'>, <class 'itertools.accumulate'>, <class 'tuple'>, <class 'corpus_statistics.NormalDist'>, <class 'BaseException'>, <class 'dict'>, <class 'itertools.count'>, <class 'operator.itemgetter'>, <class 'itertools.repeat'>, <class 'collections.abc.Iterable'>, <class 'type'>, <class 'collections.abc.Sized'>, <class 'collections.abc.Container'>, <class 'decimal.Decimal'>}
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class '_random.Random'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():139]WARNING: Excluded runtime class <class 'itertools.groupby'> from class query database as an existing class its attribute set
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class '_frozen_importlib.BuiltinImporter'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'numbers.Number'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():139]WARNING: Excluded runtime class <class 'itertools.accumulate'> from class query database as an existing class its attribute set
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'tuple'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'corpus_statistics.NormalDist'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'BaseException'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'dict'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():139]WARNING: Excluded runtime class <class 'itertools.count'> from class query database as an existing class its attribute set
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'operator.itemgetter'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():139]WARNING: Excluded runtime class <class 'itertools.repeat'> from class query database as an existing class its attribute set
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'collections.abc.Iterable'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'type'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'collections.abc.Sized'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'collections.abc.Container'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'decimal.Decimal'>
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():127]WARNING: {<class 'collections.Counter'>, <class 'random.Random'>, <class 'numbers.Complex'>, <class 'corpus_statistics.LinearRegression'>, <class 'collections.defaultdict'>, <class 'collections.abc.Reversible'>, <class 'collections.abc.Collection'>, <class 'abc.ABCMeta'>, <class 'Exception'>}
+[2026-12-13 14:41:13,153 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'collections.Counter'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'random.Random'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'numbers.Complex'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'corpus_statistics.LinearRegression'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'collections.defaultdict'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'collections.abc.Reversible'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'collections.abc.Collection'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'abc.ABCMeta'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'Exception'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():127]WARNING: {<class 'collections.abc.Sequence'>, <class 'random.SystemRandom'>, <class 'numbers.Real'>, <class 'ValueError'>}
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'collections.abc.Sequence'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'random.SystemRandom'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'numbers.Real'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'ValueError'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():127]WARNING: {<class 'corpus_statistics.StatisticsError'>, <class 'numbers.Rational'>}
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'corpus_statistics.StatisticsError'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'numbers.Rational'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():127]WARNING: {<class 'numbers.Integral'>, <class 'fractions.Fraction'>}
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'numbers.Integral'>
+[2026-12-13 14:41:13,154 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'fractions.Fraction'>
+[2026-12-13 14:41:13,169 main.py <module>():262]ERROR: Cannot match imported name tau in module corpus_statistics with unwrapped runtime object 6.283185307179586 to a runtime term!
+[2026-12-13 14:41:13,179 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,179 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,179 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,179 client.py get_class_definition_without_resolving_typing_self():902]ERROR: typing.Generic is not actually a class. Returning empty class definition.
+[2026-12-13 14:41:13,180 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,180 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,184 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,184 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,185 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,185 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: map :: __new__!
+[2026-12-13 14:41:13,185 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,185 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,186 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,188 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,195 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function _functools :: global :: reduce!
+[2026-12-13 14:41:13,198 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,198 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: map :: __new__!
+[2026-12-13 14:41:13,199 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function _functools :: global :: reduce!
+[2026-12-13 14:41:13,201 client.py get_class_definition_without_resolving_typing_self():902]ERROR: typing.Callable is not actually a class. Returning empty class definition.
+[2026-12-13 14:41:13,201 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function collections.abc :: Callable :: __call__!
+[2026-12-13 14:41:13,201 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Callable within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,201 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function collections.abc :: Callable :: __call__!
+[2026-12-13 14:41:13,206 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,206 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: map :: __new__!
+[2026-12-13 14:41:13,206 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,206 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,210 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,210 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,210 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,210 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,210 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,214 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,214 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,214 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: enumerate :: __new__!
+[2026-12-13 14:41:13,215 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,215 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function math :: global :: sumprod!
+[2026-12-13 14:41:13,215 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,215 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,215 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: map :: __new__!
+[2026-12-13 14:41:13,215 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,216 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,216 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,216 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,216 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function itertools :: repeat :: __new__!
+[2026-12-13 14:41:13,216 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,216 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,217 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,217 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,217 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,217 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,219 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,220 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,221 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,221 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,221 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: range :: __new__!
+[2026-12-13 14:41:13,221 type_definitions.py to_runtime_class():69]ERROR: Failed to convert _typeshed.SupportsDivMod into a runtime class.
+[2026-12-13 14:41:13,221 type_definitions.py to_runtime_class():69]ERROR: Failed to convert _typeshed.SupportsRDivMod into a runtime class.
+[2026-12-13 14:41:13,222 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: range :: __new__!
+[2026-12-13 14:41:13,222 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,222 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,223 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,223 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,223 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,224 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,224 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,224 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function math :: global :: sumprod!
+[2026-12-13 14:41:13,224 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,224 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,225 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function math :: global :: sumprod!
+[2026-12-13 14:41:13,225 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function math :: global :: sumprod!
+[2026-12-13 14:41:13,225 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function math :: global :: sumprod!
+[2026-12-13 14:41:13,225 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,225 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,225 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,225 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function math :: global :: sumprod!
+[2026-12-13 14:41:13,225 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function math :: global :: sumprod!
+[2026-12-13 14:41:13,225 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,227 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,230 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function itertools :: repeat :: __new__!
+[2026-12-13 14:41:13,230 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,230 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,231 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,231 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function _statistics :: global :: _normal_dist_inv_cdf!
+[2026-12-13 14:41:13,231 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: range :: __new__!
+[2026-12-13 14:41:13,231 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,232 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function corpus_statistics :: StatisticsError :: __init__!
+[2026-12-13 14:41:13,233 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Callable within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,233 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function collections.abc :: Callable :: __call__!
+[2026-12-13 14:41:13,238 client.py get_class_definition_without_resolving_typing_self():902]ERROR: typing.Any is not actually a class. Returning empty class definition.
+[2026-12-13 14:41:13,238 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,238 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,239 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,239 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,239 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,285 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class fractions.Fraction!
+[2026-12-13 14:41:13,286 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class fractions.Fraction!
+[2026-12-13 14:41:13,286 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,286 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,286 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class fractions.Fraction!
+[2026-12-13 14:41:13,286 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class fractions.Fraction!
+[2026-12-13 14:41:13,286 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class fractions.Fraction!
+[2026-12-13 14:41:13,288 client.py get_class_definition_without_resolving_typing_self():902]ERROR: decimal.Decimal is not actually a class. Returning empty class definition.
+[2026-12-13 14:41:13,288 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class decimal.Decimal!
+[2026-12-13 14:41:13,289 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:41:13,300 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.type!
+[2026-12-13 14:41:13,311 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.type!
+[2026-12-13 14:41:13,321 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.type!
+[2026-12-13 14:41:13,326 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,330 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,330 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,330 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,333 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class numbers.Rational!
+[2026-12-13 14:41:13,333 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.type!
+[2026-12-13 14:41:13,379 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:13,417 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,418 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:41:13,418 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,418 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,424 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,424 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,427 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,437 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,437 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:41:13,476 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:41:13,477 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,479 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,479 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,479 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,484 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,484 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.SupportsIndex!
+[2026-12-13 14:41:13,485 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.SupportsIndex!
+[2026-12-13 14:41:13,485 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,491 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.SupportsIndex!
+[2026-12-13 14:41:13,498 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.SupportsIndex!
+[2026-12-13 14:41:13,533 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,568 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,571 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class numbers.Complex!
+[2026-12-13 14:41:13,571 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of decimal.Decimal within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,571 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class decimal.Decimal!
+[2026-12-13 14:41:13,597 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:13,603 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,603 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,603 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,603 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,656 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,656 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,656 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,656 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:13,745 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of decimal.Decimal within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,760 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class decimal.Decimal!
+[2026-12-13 14:41:13,849 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of decimal.Decimal within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,849 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class decimal.Decimal!
+[2026-12-13 14:41:13,865 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,865 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,881 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,881 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,881 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,881 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,897 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,897 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,897 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,897 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,949 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,949 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,983 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:13,984 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,984 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,984 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,984 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,984 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,984 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:13,984 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:13,984 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,038 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:14,076 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:41:14,121 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class fractions.Fraction!
+[2026-12-13 14:41:14,146 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:14,190 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class fractions.Fraction!
+[2026-12-13 14:41:14,216 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:14,261 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class fractions.Fraction!
+[2026-12-13 14:41:14,333 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of decimal.Decimal within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,333 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class decimal.Decimal!
+[2026-12-13 14:41:14,378 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class fractions.Fraction!
+[2026-12-13 14:41:14,447 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of decimal.Decimal within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,447 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class decimal.Decimal!
+[2026-12-13 14:41:14,447 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:14,483 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:14,524 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:14,527 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:14,563 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:14,617 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:14,635 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:14,683 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:41:14,683 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:14,736 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:14,742 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:14,742 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:41:14,742 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,742 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,767 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:14,769 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class _typeshed.SupportsAdd!
+[2026-12-13 14:41:14,769 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,769 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,771 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class _typeshed.SupportsAdd!
+[2026-12-13 14:41:14,771 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:14,796 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:14,796 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,796 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,796 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,796 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,796 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,796 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,796 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,797 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,799 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class numbers.Complex!
+[2026-12-13 14:41:14,799 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:14,802 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class numbers.Complex!
+[2026-12-13 14:41:14,802 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,802 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,828 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:14,831 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class _typeshed.SupportsAdd!
+[2026-12-13 14:41:14,869 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:14,871 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class _typeshed.SupportsAdd!
+[2026-12-13 14:41:14,888 get_number_of_type_variables.py get_number_of_type_variables():70]ERROR: Failed to get class definition for corpus_statistics.NormalDist from Typeshed.
+Traceback (most recent call last):
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/caroline-lemieux/author-code/quac/get_number_of_type_variables.py", line 67, in get_number_of_type_variables
+    class_definition: TypeshedClassDefinition = client.get_class_definition(typeshed_class)
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/caroline-lemieux/author-code/quac/typeshed_client_ex/client.py", line 862, in get_class_definition
+    class_definition_without_resolving_typing_self = self.get_class_definition_without_resolving_typing_self(
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/caroline-lemieux/author-code/quac/typeshed_client_ex/client.py", line 891, in get_class_definition_without_resolving_typing_self
+    raise ModuleNotFoundError(f"No module named '{concrete_class.module_name}'")
+ModuleNotFoundError: No module named 'corpus_statistics'
+[2026-12-13 14:41:14,889 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,889 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:14,892 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class numbers.Complex!
+[2026-12-13 14:41:14,895 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class numbers.Complex!
+[2026-12-13 14:41:14,895 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,895 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,895 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,895 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,895 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,895 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,895 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,895 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,895 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,895 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,895 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,895 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,928 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,928 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,928 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,928 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,928 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,928 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,961 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,961 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,978 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_statistics.NormalDist within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,978 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_statistics.NormalDist!
+[2026-12-13 14:41:14,978 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,978 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,979 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:41:14,979 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:41:14,979 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,979 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,979 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,979 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,979 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,979 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,979 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,979 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:41:14,979 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:41:14,979 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!

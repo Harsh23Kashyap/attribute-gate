@@ -1,0 +1,8 @@
+{
+  "module": "corpus_colorsys",
+  "arm": "full-gate",
+  "files": {
+    "predictions.json": "47fc78c7a28695f68260d99595e1ef85d4d4dea11f4b438ee2380aa11a7d1fb7",
+    "queries.json": "862ca1cd60d284b9d1048980bc4b8cff90c8795b4a65da55fc2b2fa9262aa802"
+  }
+}

@@ -1,0 +1,76 @@
+{
+    "corpus_colorsys": {
+        "global": {
+            "rgb_to_yiq": {
+                "r": [
+                    "numbers.Complex"
+                ],
+                "g": [],
+                "b": [
+                    "numbers.Complex"
+                ],
+                "return": [
+                    "builtins.tuple[numbers.Complex, _typeshed.SupportsSub, _typeshed.SupportsAdd]"
+                ]
+            },
+            "yiq_to_rgb": {
+                "y": [],
+                "i": [],
+                "q": [],
+                "return": [
+                    "builtins.tuple[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "rgb_to_hls": {
+                "r": [],
+                "g": [],
+                "b": [],
+                "return": [
+                    "builtins.tuple[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "hls_to_rgb": {
+                "h": [
+                    "builtins.float"
+                ],
+                "l": [],
+                "s": [],
+                "return": [
+                    "builtins.tuple[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "_v": {
+                "m1": [
+                    "numbers.Complex"
+                ],
+                "m2": [
+                    "numbers.Complex"
+                ],
+                "hue": [],
+                "return": [
+                    "numbers.Complex"
+                ]
+            },
+            "rgb_to_hsv": {
+                "r": [],
+                "g": [],
+                "b": [],
+                "return": [
+                    "builtins.tuple[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "hsv_to_rgb": {
+                "h": [
+                    "builtins.tuple"
+                ],
+                "s": [],
+                "v": [
+                    "builtins.tuple"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.tuple, builtins.tuple, builtins.tuple]"
+                ]
+            }
+        }
+    }
+}

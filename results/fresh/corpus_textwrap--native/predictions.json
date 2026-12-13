@@ -1,0 +1,170 @@
+{
+    "corpus_textwrap": {
+        "global": {
+            "wrap": {
+                "text": [
+                    "builtins.str"
+                ],
+                "width": [
+                    "builtins.int"
+                ],
+                "kwargs": [],
+                "return": [
+                    "builtins.list[builtins.tuple]"
+                ]
+            },
+            "fill": {
+                "text": [
+                    "builtins.str"
+                ],
+                "width": [
+                    "builtins.int"
+                ],
+                "kwargs": [],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "shorten": {
+                "text": [
+                    "builtins.str"
+                ],
+                "width": [
+                    "builtins.int"
+                ],
+                "kwargs": [],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "dedent": {
+                "text": [
+                    "re.Pattern"
+                ],
+                "return": [
+                    "re.Pattern"
+                ]
+            },
+            "indent": {
+                "text": [
+                    "builtins.str"
+                ],
+                "prefix": [
+                    "_typeshed.SupportsAdd"
+                ],
+                "predicate": [
+                    "typing.Callable[[_typeshed.SupportsAdd], typing.Any]"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        },
+        "TextWrapper": {
+            "__init__": {
+                "width": [
+                    "builtins.int"
+                ],
+                "initial_indent": [
+                    "builtins.str"
+                ],
+                "subsequent_indent": [
+                    "builtins.str"
+                ],
+                "expand_tabs": [
+                    "builtins.bool"
+                ],
+                "replace_whitespace": [
+                    "builtins.bool"
+                ],
+                "fix_sentence_endings": [
+                    "builtins.bool"
+                ],
+                "break_long_words": [
+                    "builtins.bool"
+                ],
+                "drop_whitespace": [
+                    "builtins.bool"
+                ],
+                "break_on_hyphens": [
+                    "builtins.bool"
+                ],
+                "tabsize": [
+                    "builtins.int"
+                ],
+                "max_lines": [],
+                "placeholder": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "_munge_whitespace": {
+                "text": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "_split": {
+                "text": [],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "_fix_sentence_endings": {
+                "chunks": [
+                    "_typeshed.SupportsItemAccess[builtins.int, builtins.str]"
+                ],
+                "return": []
+            },
+            "_handle_long_word": {
+                "reversed_chunks": [
+                    "_typeshed.SupportsItemAccess[builtins.int, typing.Sequence[builtins.str]]"
+                ],
+                "cur_line": [
+                    "typing.MutableSequence[typing.Any]"
+                ],
+                "cur_len": [
+                    "builtins.int"
+                ],
+                "width": [
+                    "builtins.int"
+                ],
+                "return": []
+            },
+            "_wrap_chunks": {
+                "chunks": [
+                    "typing.MutableSequence[typing.Sequence[builtins.str]]"
+                ],
+                "return": [
+                    "builtins.list[builtins.tuple]"
+                ]
+            },
+            "_split_chunks": {
+                "text": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "wrap": {
+                "text": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.list[builtins.tuple]"
+                ]
+            },
+            "fill": {
+                "text": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        }
+    }
+}

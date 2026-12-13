@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f2f4f7" />
+    <meta
+      name="description"
+      content="Inspect native QuAC type suggestions, attribute filtering and real checker evidence on pinned Python source."
+    />
+    <title>Attribute Gate — review a type before rejecting it</title>
+    <link rel="stylesheet" href="style.css?v=1" />
+    <script defer src="app.js?v=1"></script>
+  </head>
+  <body>
+    <a class="skip" href="#bench">Skip to annotation review</a>
+    <header>
+      <a class="brand" href="#"
+        ><svg viewBox="0 0 30 26" aria-hidden="true">
+          <path
+            d="M10 3H6v7l-3 3 3 3v7h4M20 3h4v7l3 3-3 3v7h-4"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+          <path
+            d="m12 13 3 3 5-6"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          /></svg
+        >Attribute Gate</a
+      >
+      <nav aria-label="Main">
+        <a href="#bench">Review bench</a><a href="#findings">The result</a
+        ><a href="https://github.com/Harsh23Kashyap/attribute-gate"
+          >Repository</a
+        >
+      </nav>
+      <button id="theme" aria-label="Switch to dark theme">Dark</button>
+    </header>
+    <main>
+      <section class="opening">
+        <div>
+          <p class="eyebrow">An extension study of Wu &amp; Lemieux’s QuAC</p>
+          <h1>Requiring every attribute<br />reduced coverage.</h1>
+          <p class="lede">
+            The strict gate kept <strong>95 of 192</strong> suggestions without
+            new checker errors. Native QuAC kept <strong>123</strong>. Look
+            inside the losses before treating a missing attribute as a reason to
+            reject a type.
+          </p>
+          <a class="jump" href="#bench"
+            >Inspect an actual suggestion <span aria-hidden="true">↘</span></a
+          >
+        </div>
+        <div class="margin-note">
+          <p class="folio">The trade-off</p>
+          <p class="large-number">−28<span>quiet-checker suggestions</span></p>
+          <p class="small">
+            One gain, 29 losses, 162 ties. The single gain contains
+            <code>Any</code>; a quiet checker is not proof of a precise type.
+          </p>
+        </div>
+      </section>
+      <section id="bench" tabindex="-1" aria-labelledby="bench-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">The annotation review bench</p>
+            <h2 id="bench-title">Read the code. Keep the evidence.</h2>
+          </div>
+          <button id="font" aria-pressed="false">Larger text</button>
+        </div>
+        <p id="loading" role="status">Loading the frozen study…</p>
+        <div id="app" hidden>
+          <div class="toolbar">
+            <label
+              >Module<select id="module">
+                <option value="all">All six modules</option>
+              </select></label
+            ><label
+              >Compare the gate<select id="filter">
+                <option value="all">All 192 slots</option>
+                <option value="loss">Losses versus native</option>
+                <option value="gain">Gain versus native</option>
+                <option value="tie">Ties versus native</option>
+                <option value="abstained">Gate abstentions</option>
+              </select></label
+            ><label class="slot-control"
+              >Recorded slot<select id="case"></select
+            ></label>
+          </div>
+          <div class="case-toolbar">
+            <p id="case-label" class="small"></p>
+            <div>
+              <button id="prev" aria-label="Previous slot">←</button
+              ><button id="next" aria-label="Next slot">→</button
+              ><button id="review-open">Review decision</button>
+            </div>
+          </div>
+          <div id="error" hidden role="alert">
+            <p id="error-text"></p>
+            <button id="retry">Retry saved evidence</button>
+          </div>
+          <div id="empty" hidden role="status">
+            No slots match this filter. Choose another module or comparison.
+          </div>
+          <div id="result">
+            <div class="workbench">
+              <div class="specimen">
+                <div class="code-heading">
+                  <span id="filename"></span><span>Pinned, untyped input</span>
+                </div>
+                <pre
+                  id="source"
+                  tabindex="0"
+                  aria-label="Selected function source"
+                ></pre>
+                <p class="small" id="source-caption"></p>
+              </div>
+              <div class="evidence">
+                <fieldset class="policies">
+                  <legend>Recorded policy</legend>
+                  <label
+                    ><input
+                      type="radio"
+                      name="policy"
+                      value="native"
+                      checked
+                    />Native</label
+                  ><label
+                    ><input
+                      type="radio"
+                      name="policy"
+                      value="coverage-first"
+                    />Coverage first</label
+                  ><label
+                    ><input type="radio" name="policy" value="full-gate" />Full
+                    gate</label
+                  >
+                </fieldset>
+                <p class="eyebrow">Suggested annotation</p>
+                <code id="prediction" class="prediction"></code>
+                <p id="outcome" class="outcome" role="status"></p>
+                <p id="baseline" class="small"></p>
+                <p id="any-warning" class="warning" hidden></p>
+                <div id="diagnostics"></div>
+                <p id="decision-status" class="small"></p>
+                <button id="export" class="primary">Export this review</button>
+                <p id="export-status" class="small" role="status"></p>
+              </div>
+            </div>
+            <div class="trace">
+              <div>
+                <h3>What reached the query?</h3>
+                <p id="trace-description"></p>
+                <label
+                  >Root-matching class query<select id="query"></select
+                ></label>
+                <p class="small">
+                  A shared or recursive query can contain this slot’s root. It
+                  is not necessarily the unique cause of its final type.
+                </p>
+                <div class="trace-controls">
+                  <button id="play" aria-pressed="false">
+                    Follow the evidence</button
+                  ><button id="step">Next step</button>
+                </div>
+                <p id="step-status" class="small" role="status"></p>
+              </div>
+              <div>
+                <svg
+                  id="flow"
+                  viewBox="0 0 650 130"
+                  role="img"
+                  aria-label="Recorded review stages: source, attribute evidence, suggestion, checker"
+                ></svg>
+                <div id="attributes" class="attribute-list"></div>
+                <p id="query-status" class="small"></p>
+                <div class="table-wrap">
+                  <table id="candidates">
+                    <caption>
+                      First six retained or native-ranked class candidates
+                    </caption>
+                    <thead>
+                      <tr>
+                        <th>Class</th>
+                        <th>BM25</th>
+                        <th>Attributes covered</th>
+                        <th>Retained</th>
+                      </tr>
+                    </thead>
+                    <tbody id="candidate-rows"></tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+            <details>
+              <summary>All three saved outcomes</summary>
+              <div class="table-wrap">
+                <table>
+                  <caption>
+                    Same input slot, separate native executions
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th>Policy</th>
+                      <th>Prediction</th>
+                      <th>New diagnostics</th>
+                      <th>Existing baseline diagnostics</th>
+                    </tr>
+                  </thead>
+                  <tbody id="arm-rows"></tbody>
+                </table>
+              </div>
+            </details>
+            <details>
+              <summary>Raw checker evidence and source hashes</summary>
+              <p>
+                Each fixture changes only one annotation. Baseline and annotated
+                fixtures use the same imports. Existing errors are not hidden.
+                These are saved runs; the browser does not execute a new
+                checker.
+              </p>
+              <pre
+                id="raw"
+                tabindex="0"
+                aria-label="Raw saved checker evidence"
+              ></pre>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section id="findings">
+        <p class="eyebrow">The paired result</p>
+        <h2>
+          The gate abstained more often.<br />It did not recover useful
+          coverage.
+        </h2>
+        <p class="finding-lede">
+          Requiring all observed attribute names reduced suggestions from 153 to
+          109. Fourteen gated suggestions still added checker errors. Its one
+          apparent gain used <code>MutableSequence[Any]</code>, leaving element
+          typing unresolved.
+        </p>
+        <figure>
+          <svg
+            id="pairs"
+            viewBox="0 0 900 310"
+            role="img"
+            aria-label="192 paired slots: one gain, 29 losses and 162 ties for the full gate versus native QuAC"
+          ></svg>
+          <figcaption>
+            All 192 fixed slots. A gain or loss means a change in the registered
+            no-new-diagnostic criterion, not human-validated correctness.
+          </figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <caption>
+              First frozen run, all policies share 192 selected slots
+            </caption>
+            <thead>
+              <tr>
+                <th>Policy</th>
+                <th>Suggestions</th>
+                <th>No new errors</th>
+                <th>Entire fixture error-free</th>
+                <th>Abstentions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Native QuAC</td>
+                <td>153</td>
+                <td>123</td>
+                <td>7</td>
+                <td>39</td>
+              </tr>
+              <tr>
+                <td>Coverage first</td>
+                <td>153</td>
+                <td>123</td>
+                <td>7</td>
+                <td>39</td>
+              </tr>
+              <tr>
+                <td>Full gate</td>
+                <td>109</td>
+                <td>95</td>
+                <td>3</td>
+                <td>83</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p id="fresh-status" class="small">
+          Fresh execution status is loading.
+        </p>
+        <details>
+          <summary>What extends the paper?</summary>
+          <p>
+            <a href="https://www.carolemieux.com/quac_oopsla_2024.pdf"
+              >Wu and Lemieux’s QuAC paper</a
+            >
+            uses attribute constraints, BM25 class retrieval and recursive
+            container typing. It already identifies ranking failures and
+            proposes type-checker integration. This project implements two
+            bounded attribute-coverage policies in the actual native inference
+            pipeline and evaluates them with a separate checker on a new
+            six-module corpus.
+          </p>
+          <p>
+            Attribute filtering is not a new type system. The practical addition
+            is this review bench: source, candidate requirements, abstentions
+            and checker evidence stay together, so a reviewer can inspect a
+            suggestion instead of treating every attribute mismatch or quiet
+            checker as decisive.
+          </p>
+        </details>
+        <details>
+          <summary>Protocol and independent verification</summary>
+          <p>
+            Six pinned CPython 3.12.12 modules supplied 446 eligible slots. A
+            hash selected 192 before inference. Author revision
+            <code>1488869</code> is unchanged. Native, coverage-first and
+            full-gate policies share the same slot denominator and candidate
+            databases. The checker was not used to choose predictions.
+          </p>
+          <p>
+            Independent 80-digit Decimal scoring checked 45,087 values over 980
+            class-query calls. Independent AST and diagnostic checks covered all
+            576 arm-slot records. The author-example preflight matched the
+            documented predictions while emitting 32 error-level and four
+            warning-level log messages, which were retained.
+          </p>
+          <p>
+            <a
+              href="https://github.com/Harsh23Kashyap/attribute-gate/blob/main/PROTOCOL.md"
+              >Protocol</a
+            >
+            ·
+            <a
+              href="https://github.com/Harsh23Kashyap/attribute-gate/blob/main/RESULTS.md"
+              >Results</a
+            >
+            ·
+            <a
+              href="https://github.com/Harsh23Kashyap/attribute-gate/blob/main/REPRODUCTION.json"
+              >Fresh-run evidence</a
+            >
+          </p>
+        </details>
+        <details>
+          <summary>What a quiet checker does not establish</summary>
+          <p>
+            Most checked fixtures already had errors. The primary measure asks
+            whether a suggestion adds a new diagnostic, not whether the whole
+            file is correct. Nested <code>Any</code> can suppress checks. Static
+            acceptance is not runtime soundness, compatibility with unseen
+            callers, or a human assessment of the intended type.
+          </p>
+          <p>
+            The corpus has six chosen standard-library modules, renamed and
+            stripped of existing annotations. It is not the paper’s original
+            benchmark suite. Current dependencies, native tie behaviour and
+            control-flow-insensitive requirements limit interpretation. No
+            general speedup, new inference theorem or population superiority is
+            claimed.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <span>Harsh Kashyap · independent study</span
+      ><a href="https://github.com/Harsh23Kashyap/attribute-gate"
+        >Code and saved evidence ↗</a
+      >
+    </footer>
+    <dialog id="review">
+      <form method="dialog">
+        <h2>Review this suggestion</h2>
+        <p>
+          Your decision is stored in this browser and included in the export.
+        </p>
+        <label
+          >Decision<select id="decision">
+            <option value="hold">Hold for manual review</option>
+            <option value="native">Prefer native outcome</option>
+            <option value="coverage-first">
+              Prefer coverage-first outcome
+            </option>
+            <option value="full-gate">Prefer full-gate outcome</option>
+          </select></label
+        ><label for="note">Reviewer note</label
+        ><textarea id="note" rows="5" maxlength="5000"></textarea>
+        <div class="dialog-actions">
+          <button value="cancel">Cancel</button
+          ><button id="save" class="primary" value="save">Save review</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

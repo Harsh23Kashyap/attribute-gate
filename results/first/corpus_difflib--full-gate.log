@@ -1,0 +1,422 @@
+[2026-12-13 14:35:18,254 get_module_names_to_imported_names_to_runtime_objects.py get_module_names_to_imported_names_to_runtime_objects():40]ERROR: Cannot match imported name re in module corpus_difflib to a runtime object!
+[2026-12-13 14:35:18,254 get_module_names_to_imported_names_to_runtime_objects.py get_module_names_to_imported_names_to_runtime_objects():40]ERROR: Cannot match imported name doctest in module corpus_difflib to a runtime object!
+[2026-12-13 14:35:18,255 get_module_names_to_imported_names_to_runtime_objects.py get_module_names_to_imported_names_to_runtime_objects():40]ERROR: Cannot match imported name difflib in module corpus_difflib to a runtime object!
+[2026-12-13 14:35:18,306 client.py get_class_definition_without_resolving_typing_self():902]ERROR: typing.Protocol is not actually a class. Returning empty class definition.
+[2026-12-13 14:35:18,316 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,316 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,316 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,316 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,316 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,316 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,316 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,316 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,316 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,316 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,316 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,316 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,316 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():127]WARNING: {<class 'object'>}
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'object'>
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():127]WARNING: {<class 're.Scanner'>, <class 'corpus_difflib.HtmlDiff'>, <class 'corpus_difflib.Differ'>, <class 'corpus_difflib.SequenceMatcher'>, <class 're.Match'>, <class 'tuple'>, <class 'types.GenericAlias'>, <class 'int'>, <enum 'Enum'>, <class 'BaseException'>, <class 're.Pattern'>}
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 're.Scanner'>
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'corpus_difflib.HtmlDiff'>
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'corpus_difflib.Differ'>
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'corpus_difflib.SequenceMatcher'>
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 're.Match'>
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'tuple'>
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'types.GenericAlias'>
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'int'>
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <enum 'Enum'>
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'BaseException'>
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 're.Pattern'>
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():127]WARNING: {<flag 'Flag'>, <class 'corpus_difflib.Match'>, <enum 'ReprEnum'>, <flag 'IntFlag'>, <class 'Exception'>}
+[2026-12-13 14:35:18,318 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <flag 'Flag'>
+[2026-12-13 14:35:18,319 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'corpus_difflib.Match'>
+[2026-12-13 14:35:18,319 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <enum 'ReprEnum'>
+[2026-12-13 14:35:18,320 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <flag 'IntFlag'>
+[2026-12-13 14:35:18,320 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'Exception'>
+[2026-12-13 14:35:18,320 class_query.py initialize_class_query_database():127]WARNING: {<flag 'RegexFlag'>, <class 're.error'>}
+[2026-12-13 14:35:18,321 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <flag 'RegexFlag'>
+[2026-12-13 14:35:18,321 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 're.error'>
+[2026-12-13 14:35:18,352 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `isjunk` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,352 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `b` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,352 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `a` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `autojunk` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `a` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `a` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `opcodes` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `matching_blocks` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `b` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `b` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `opcodes` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `matching_blocks` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `fullbcount` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `__chain_b` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `b` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `b2j` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,353 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,353 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,353 client.py get_class_definition_without_resolving_typing_self():902]ERROR: typing.Generic is not actually a class. Returning empty class definition.
+[2026-12-13 14:35:18,356 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: enumerate :: __new__!
+[2026-12-13 14:35:18,356 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,356 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,356 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,356 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,357 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,357 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,358 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,358 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,358 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `bjunk` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,358 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `isjunk` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,358 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `bpopular` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,358 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `autojunk` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,359 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `a` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,359 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `b` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,359 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `b2j` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,359 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `bjunk` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,360 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,360 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,361 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: range :: __new__!
+[2026-12-13 14:35:18,363 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `matching_blocks` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,363 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `matching_blocks` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,363 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `a` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,363 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `b` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,363 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,363 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,364 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_make` in class <class 'type'>!
+[2026-12-13 14:35:18,364 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,365 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: map :: __new__!
+[2026-12-13 14:35:18,365 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `matching_blocks` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,365 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `matching_blocks` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,365 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `opcodes` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,365 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `opcodes` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,365 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `opcodes` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,369 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `a` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,369 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `b` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,369 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `fullbcount` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,369 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `fullbcount` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,369 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `b` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,369 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `fullbcount` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,369 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `a` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,370 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `a` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,370 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `b` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,370 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `a` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,370 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `b` in class <class 'corpus_difflib.SequenceMatcher'>!
+[2026-12-13 14:35:18,372 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,378 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `linejunk` in class <class 'corpus_difflib.Differ'>!
+[2026-12-13 14:35:18,378 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `charjunk` in class <class 'corpus_difflib.Differ'>!
+[2026-12-13 14:35:18,378 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `linejunk` in class <class 'corpus_difflib.Differ'>!
+[2026-12-13 14:35:18,378 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: range :: __new__!
+[2026-12-13 14:35:18,379 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `charjunk` in class <class 'corpus_difflib.Differ'>!
+[2026-12-13 14:35:18,379 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: range :: __new__!
+[2026-12-13 14:35:18,379 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: range :: __new__!
+[2026-12-13 14:35:18,387 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: map :: __new__!
+[2026-12-13 14:35:18,387 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: map :: __new__!
+[2026-12-13 14:35:18,389 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,389 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: reversed :: __new__!
+[2026-12-13 14:35:18,390 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `append` in class <class 'collections.abc.Sized'>!
+[2026-12-13 14:35:18,390 type_definitions.py to_runtime_class():69]ERROR: Failed to convert _typeshed.SupportsNext into a runtime class.
+[2026-12-13 14:35:18,390 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,393 type_definitions.py to_runtime_class():69]ERROR: Failed to convert _typeshed.SupportsNext into a runtime class.
+[2026-12-13 14:35:18,393 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `append` in class <class 'collections.abc.Sized'>!
+[2026-12-13 14:35:18,393 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `append` in class <class 'collections.abc.Sized'>!
+[2026-12-13 14:35:18,393 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `pop` in class <class 'collections.abc.Sized'>!
+[2026-12-13 14:35:18,394 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `pop` in class <class 'collections.abc.Sized'>!
+[2026-12-13 14:35:18,394 type_definitions.py to_runtime_class():69]ERROR: Failed to convert _typeshed.SupportsNext into a runtime class.
+[2026-12-13 14:35:18,394 type_definitions.py to_runtime_class():69]ERROR: Failed to convert _typeshed.SupportsNext into a runtime class.
+[2026-12-13 14:35:18,395 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_tabsize` in class <class 'corpus_difflib.HtmlDiff'>!
+[2026-12-13 14:35:18,395 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_wrapcolumn` in class <class 'corpus_difflib.HtmlDiff'>!
+[2026-12-13 14:35:18,395 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_linejunk` in class <class 'corpus_difflib.HtmlDiff'>!
+[2026-12-13 14:35:18,395 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_charjunk` in class <class 'corpus_difflib.HtmlDiff'>!
+[2026-12-13 14:35:18,395 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_tabsize` in class <class 'corpus_difflib.HtmlDiff'>!
+[2026-12-13 14:35:18,396 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_wrapcolumn` in class <class 'corpus_difflib.HtmlDiff'>!
+[2026-12-13 14:35:18,396 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `count` in class <class 'collections.abc.Sized'>!
+[2026-12-13 14:35:18,397 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_prefix` in class <class 'corpus_difflib.HtmlDiff'>!
+[2026-12-13 14:35:18,397 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_prefix` in class <class 'corpus_difflib.HtmlDiff'>!
+[2026-12-13 14:35:18,398 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_prefix` in class <class 'corpus_difflib.HtmlDiff'>!
+[2026-12-13 14:35:18,398 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: enumerate :: __new__!
+[2026-12-13 14:35:18,399 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_linejunk` in class <class 'corpus_difflib.HtmlDiff'>!
+[2026-12-13 14:35:18,399 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_charjunk` in class <class 'corpus_difflib.HtmlDiff'>!
+[2026-12-13 14:35:18,399 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_wrapcolumn` in class <class 'corpus_difflib.HtmlDiff'>!
+[2026-12-13 14:35:18,399 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: range :: __new__!
+[2026-12-13 14:35:18,400 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_prefix` in class <class 'corpus_difflib.HtmlDiff'>!
+[2026-12-13 14:35:18,406 client.py get_class_definition_without_resolving_typing_self():902]ERROR: typing.Any is not actually a class. Returning empty class definition.
+[2026-12-13 14:35:18,406 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,410 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class numbers.Complex!
+[2026-12-13 14:35:18,411 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:35:18,411 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,411 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,413 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,413 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,448 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,448 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,474 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,474 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,474 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,474 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,474 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,474 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,475 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,475 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,475 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,477 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,477 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,477 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,477 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,477 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,477 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,477 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,477 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,477 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,478 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:35:18,512 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,512 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,512 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,512 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,513 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,552 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,553 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,592 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,592 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,593 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,593 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,593 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,593 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,649 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,649 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,650 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,650 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,650 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,650 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,650 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,685 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,685 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,685 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,685 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,685 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,726 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,726 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,766 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,766 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,766 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,767 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,767 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,767 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,803 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,803 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,803 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,803 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,803 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,803 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,806 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:35:18,845 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,848 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:35:18,887 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,888 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,888 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,891 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bytes!
+[2026-12-13 14:35:18,891 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bytes!
+[2026-12-13 14:35:18,891 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bytes!
+[2026-12-13 14:35:18,891 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bytes!
+[2026-12-13 14:35:18,892 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:35:18,892 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bytes!
+[2026-12-13 14:35:18,896 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,896 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bytes!
+[2026-12-13 14:35:18,896 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bytes!
+[2026-12-13 14:35:18,896 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bytes!
+[2026-12-13 14:35:18,897 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bytes!
+[2026-12-13 14:35:18,897 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:35:18,897 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bytes!
+[2026-12-13 14:35:18,897 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,897 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,897 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,897 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,897 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,898 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,898 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,898 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,900 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,900 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,936 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,936 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,936 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,936 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,939 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,939 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,939 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,939 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,939 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:35:18,939 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,939 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,941 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,941 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,941 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,941 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,941 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,941 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,941 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,941 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,942 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,942 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:18,942 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:35:18,942 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,942 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,942 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,942 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,942 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,942 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,942 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,942 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,942 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,942 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,942 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,942 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,942 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,942 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,942 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,942 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,979 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,979 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,979 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,979 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,979 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,979 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,979 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,980 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,980 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,980 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:18,980 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:18,980 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,015 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,015 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,035 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:35:19,075 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,076 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,076 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,076 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,076 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:35:19,076 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:35:19,076 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.float!
+[2026-12-13 14:35:19,076 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,076 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,076 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,076 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,076 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,076 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,077 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,077 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,079 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,079 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,079 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,079 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,079 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,079 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,079 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,079 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,080 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,080 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,080 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,085 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,085 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,085 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,085 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,087 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,087 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,087 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,087 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,124 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,124 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,126 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,126 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,129 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,129 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,129 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,129 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,166 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,166 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,168 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,168 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,171 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,171 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,171 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,171 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,211 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,211 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,211 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,211 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,211 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,212 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,212 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,212 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,212 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,212 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,212 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,251 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,291 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,331 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,331 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,331 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,332 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:35:19,332 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,332 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,332 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,332 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,383 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,383 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,432 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,432 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,432 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,432 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,432 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:35:19,468 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,469 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,469 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,469 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,469 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,472 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,475 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,477 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,477 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,518 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,518 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,518 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,518 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,520 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,521 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,521 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,521 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,521 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,521 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,521 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,521 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,521 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,521 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,524 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,524 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,530 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,530 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,530 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,530 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,531 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,533 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class types.CodeType!
+[2026-12-13 14:35:19,533 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,533 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,533 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,534 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,550 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:35:19,551 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,551 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,551 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:35:19,551 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,551 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,600 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,600 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,649 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,649 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,649 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,649 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:35:19,649 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:35:19,685 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,685 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:35:19,685 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:35:19,685 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!

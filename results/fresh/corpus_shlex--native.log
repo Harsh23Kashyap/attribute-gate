@@ -1,0 +1,295 @@
+[2026-12-13 14:38:28,355 get_definitions_to_runtime_terms_mappings.py get_definitions_to_runtime_terms_mappings():97]ERROR: Cannot match unwrapped runtime function corpus_shlex.shlex.punctuation_chars to a named function definition!
+[2026-12-13 14:38:28,391 client.py get_class_definition_without_resolving_typing_self():902]ERROR: typing.Protocol is not actually a class. Returning empty class definition.
+[2026-12-13 14:38:28,401 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,401 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,401 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,401 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,401 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,402 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,402 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,402 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,402 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,402 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,402 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,402 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,402 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():127]WARNING: {<class 'object'>}
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'object'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():127]WARNING: {<class 'collections.deque'>, <class 'collections.abc.Container'>, <class 'abc.ABC'>, <class '_frozen_importlib.BuiltinImporter'>, <class 'BaseException'>, <class 'types.GenericAlias'>, <enum 'Enum'>, <class 're.Pattern'>, <class 're.Scanner'>, <class 'collections.abc.Sized'>, <class 'collections.abc.Iterable'>, <class 'corpus_shlex.shlex'>, <class 'posix.DirEntry'>, <class 'tuple'>, <class '_frozen_importlib.FrozenImporter'>, <class 'os._wrap_close'>, <class 'int'>, <class '_io._IOBase'>, <class 're.Match'>}
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'collections.deque'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'collections.abc.Container'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():139]WARNING: Excluded runtime class <class 'abc.ABC'> from class query database as an existing class its attribute set
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class '_frozen_importlib.BuiltinImporter'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'BaseException'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'types.GenericAlias'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <enum 'Enum'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 're.Pattern'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 're.Scanner'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'collections.abc.Sized'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'collections.abc.Iterable'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'corpus_shlex.shlex'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'posix.DirEntry'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'tuple'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class '_frozen_importlib.FrozenImporter'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'os._wrap_close'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'int'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class '_io._IOBase'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 're.Match'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():127]WARNING: {<class 'os.stat_result'>, <class 'collections.abc.Collection'>, <flag 'Flag'>, <class 'os.PathLike'>, <enum 'ReprEnum'>, <class 'os.statvfs_result'>, <class 'posix.uname_result'>, <flag 'IntFlag'>, <class '_io._TextIOBase'>, <class 'Exception'>, <class 'posix.times_result'>, <class 'os.terminal_size'>}
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'os.stat_result'>
+[2026-12-13 14:38:28,404 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'collections.abc.Collection'>
+[2026-12-13 14:38:28,405 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <flag 'Flag'>
+[2026-12-13 14:38:28,405 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'os.PathLike'>
+[2026-12-13 14:38:28,405 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <enum 'ReprEnum'>
+[2026-12-13 14:38:28,405 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'os.statvfs_result'>
+[2026-12-13 14:38:28,405 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'posix.uname_result'>
+[2026-12-13 14:38:28,406 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <flag 'IntFlag'>
+[2026-12-13 14:38:28,406 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class '_io._TextIOBase'>
+[2026-12-13 14:38:28,406 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'Exception'>
+[2026-12-13 14:38:28,406 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'posix.times_result'>
+[2026-12-13 14:38:28,406 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'os.terminal_size'>
+[2026-12-13 14:38:28,406 class_query.py initialize_class_query_database():127]WARNING: {<class 're.error'>, <class 'collections.abc.Mapping'>, <class 'OSError'>, <flag 'RegexFlag'>, <class '_io.StringIO'>}
+[2026-12-13 14:38:28,406 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 're.error'>
+[2026-12-13 14:38:28,406 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'collections.abc.Mapping'>
+[2026-12-13 14:38:28,406 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'OSError'>
+[2026-12-13 14:38:28,407 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <flag 'RegexFlag'>
+[2026-12-13 14:38:28,407 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class '_io.StringIO'>
+[2026-12-13 14:38:28,407 class_query.py initialize_class_query_database():127]WARNING: {<class 'collections.abc.MutableMapping'>}
+[2026-12-13 14:38:28,407 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'collections.abc.MutableMapping'>
+[2026-12-13 14:38:28,407 class_query.py initialize_class_query_database():127]WARNING: {<class 'os._Environ'>}
+[2026-12-13 14:38:28,407 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'os._Environ'>
+[2026-12-13 14:38:28,434 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,435 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,435 client.py get_class_definition_without_resolving_typing_self():902]ERROR: typing.Generic is not actually a class. Returning empty class definition.
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `instream` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `infile` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `instream` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `infile` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `eof` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `eof` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `commenters` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `wordchars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `wordchars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `whitespace` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `whitespace_split` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `quotes` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,437 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `escape` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,438 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `escapedquotes` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,438 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,440 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,440 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,440 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,440 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,440 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,440 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,441 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `pushback` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,441 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `lineno` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,441 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `debug` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,441 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,441 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `filestack` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,441 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `source` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,441 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_punctuation_chars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,441 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_pushback_chars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,441 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `wordchars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,441 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `wordchars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,441 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,442 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,442 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,443 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `wordchars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,443 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `wordchars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,443 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `debug` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `pushback` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `filestack` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `infile` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `instream` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `lineno` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `infile` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `instream` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `lineno` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `debug` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `infile` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `instream` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `instream` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `filestack` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `infile` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `instream` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `lineno` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,444 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `debug` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,445 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `instream` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,445 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `lineno` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,445 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,445 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `pushback` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,445 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `pushback` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,445 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `debug` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,445 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `source` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,445 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `source` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,445 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `eof` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,445 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `filestack` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,445 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `eof` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,445 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `debug` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,445 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `eof` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,446 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_pushback_chars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,446 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_pushback_chars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,446 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `instream` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,446 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `lineno` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,446 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `debug` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `whitespace` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `debug` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `commenters` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `instream` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `lineno` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `escape` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `wordchars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `quotes` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `whitespace_split` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,447 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `quotes` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `debug` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `escape` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `escapedquotes` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `escape` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `debug` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `quotes` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,448 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `whitespace` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `debug` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `commenters` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `instream` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `lineno` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `whitespace` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_pushback_chars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `quotes` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,449 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `escape` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `wordchars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `quotes` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `whitespace_split` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `_pushback_chars` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `pushback` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `debug` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `state` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `token` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `posix` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `debug` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,450 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `infile` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,456 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `infile` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,456 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function _io :: global :: open!
+[2026-12-13 14:38:28,457 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `infile` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,457 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `lineno` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,457 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `eof` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,457 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `whitespace_split` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,457 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `commenters` in class <class 'corpus_shlex.shlex'>!
+[2026-12-13 14:38:28,457 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,461 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,462 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function _io :: global :: open!
+[2026-12-13 14:38:28,536 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:38:28,537 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:38:28,537 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:38:28,537 client.py get_class_definition_without_resolving_typing_self():902]ERROR: typing.Any is not actually a class. Returning empty class definition.
+[2026-12-13 14:38:28,537 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:38:28,539 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,539 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:38:28,539 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:38:28,542 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class types.CodeType!
+[2026-12-13 14:38:28,542 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:38:28,545 get_number_of_type_variables.py get_number_of_type_variables():70]ERROR: Failed to get class definition for corpus_shlex.shlex from Typeshed.
+Traceback (most recent call last):
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/caroline-lemieux/author-code/quac/get_number_of_type_variables.py", line 67, in get_number_of_type_variables
+    class_definition: TypeshedClassDefinition = client.get_class_definition(typeshed_class)
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/caroline-lemieux/author-code/quac/typeshed_client_ex/client.py", line 862, in get_class_definition
+    class_definition_without_resolving_typing_self = self.get_class_definition_without_resolving_typing_self(
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/harshkashyap/Projects/Research/Professor-Outreach/sessions/new-faculty-research-2026-12-12/projects/caroline-lemieux/author-code/quac/typeshed_client_ex/client.py", line 891, in get_class_definition_without_resolving_typing_self
+    raise ModuleNotFoundError(f"No module named '{concrete_class.module_name}'")
+ModuleNotFoundError: No module named 'corpus_shlex'
+[2026-12-13 14:38:28,545 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_shlex.shlex!
+[2026-12-13 14:38:28,545 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,545 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:38:28,612 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:38:28,612 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,612 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:38:28,612 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:38:28,703 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:38:28,704 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,704 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:38:28,704 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.object!
+[2026-12-13 14:38:28,704 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,704 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:38:28,770 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:38:28,770 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,770 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:38:28,770 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,770 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:38:28,770 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,770 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:38:28,816 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:38:28,861 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:38:28,906 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:38:28,906 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,906 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:38:28,906 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,906 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:38:28,906 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,906 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:38:28,906 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:38:28,906 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of corpus_shlex.shlex within the class itself. Returning empty class definition.
+[2026-12-13 14:38:28,906 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class corpus_shlex.shlex!
+[2026-12-13 14:38:28,952 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!

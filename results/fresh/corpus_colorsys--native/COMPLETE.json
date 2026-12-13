@@ -1,0 +1,8 @@
+{
+  "module": "corpus_colorsys",
+  "arm": "native",
+  "files": {
+    "predictions.json": "bedcf4e2557689bbb74b362113e4e0225fee14b719a98476288bb18890440443",
+    "queries.json": "7517605e9ed29d6f74e49048223527688bcab794119f8830f3e72711687efe50"
+  }
+}

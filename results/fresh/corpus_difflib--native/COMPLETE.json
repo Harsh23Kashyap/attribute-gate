@@ -1,0 +1,8 @@
+{
+  "module": "corpus_difflib",
+  "arm": "native",
+  "files": {
+    "predictions.json": "439874ea087a1eaeb860e64cc46b03de85b5a0cb72650dbe0202b6b2ef271507",
+    "queries.json": "d90dc9404b9f397d0329dcb372d45a7a9c349406e696ed8da5f51df43554db53"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "module": "corpus_shlex",
+  "arm": "full-gate",
+  "files": {
+    "predictions.json": "505150b0284a35b907540d539fbcc296380076645ec02ee04ac84ecdd448fec0",
+    "queries.json": "be9c853b26b6be7e3e2add927bec78f3e8a2a16dcd2a7d29b37f7e4c9feb6bee"
+  }
+}

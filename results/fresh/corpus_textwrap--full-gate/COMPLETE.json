@@ -1,0 +1,8 @@
+{
+  "module": "corpus_textwrap",
+  "arm": "full-gate",
+  "files": {
+    "predictions.json": "17bb224301ee8ffbd3cf3204f43c8e852d153e46d57dfc69a7256337305201af",
+    "queries.json": "3a7d781e0a63577f94e7206695d156a34ad38cde36d716b779135fc46a29ecc5"
+  }
+}

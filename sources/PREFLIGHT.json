@@ -1,0 +1,9 @@
+{
+  "native_example_exit": 0,
+  "readme_predictions_match": true,
+  "native_log_error_lines": 32,
+  "native_log_warning_lines": 4,
+  "warnings_not_hidden": true,
+  "synthetic_query_policies_independently_checked": 3,
+  "cohort_predictions_not_executed": true
+}

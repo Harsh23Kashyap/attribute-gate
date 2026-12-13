@@ -1,0 +1,36 @@
+{
+    "bm_math": {
+        "global": {
+            "maximize": {
+                "points": [
+                    "typing.Sequence[bm_math.Point]"
+                ],
+                "return": [
+                    "bm_math.Point"
+                ]
+            }
+        },
+        "Point": {
+            "__init__": {
+                "i": [],
+                "return": []
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "normalize": {
+                "return": []
+            },
+            "maximize": {
+                "other": [
+                    "bm_math.Point"
+                ],
+                "return": [
+                    "bm_math.Point"
+                ]
+            }
+        }
+    }
+}

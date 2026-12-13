@@ -1,0 +1,8 @@
+{
+  "module": "corpus_statistics",
+  "arm": "native",
+  "files": {
+    "predictions.json": "c8bf22f4c76e9058763a0b312387693547cb6ba0e38b10df6dc6648f36fa705a",
+    "queries.json": "be471eb1d05d62967dcd1513860068d29d6bc581153f2e25fa9db1db1ce325b6"
+  }
+}

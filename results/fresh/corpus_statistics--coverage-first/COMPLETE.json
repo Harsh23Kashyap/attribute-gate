@@ -1,0 +1,8 @@
+{
+  "module": "corpus_statistics",
+  "arm": "coverage-first",
+  "files": {
+    "predictions.json": "67b11f96f4efd5a3fa11f8529fecbc4906049581eda6ef91d2a9a943b9a8d5a3",
+    "queries.json": "73c9fb96b0c6736aa59def09a994822662a7131fa5e8eed436a867173554a3d8"
+  }
+}

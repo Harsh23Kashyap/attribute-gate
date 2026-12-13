@@ -1,0 +1,66 @@
+{
+  "python": "3.12.12 (main, Jan 14 2026, 23:36:32) [Clang 21.1.4 ]",
+  "modules": [
+    {
+      "original_module": "textwrap",
+      "analysis_module": "corpus_textwrap",
+      "raw_sha256": "62867e40cdea6669b361f72af4d7daf0359f207c92cbeddfc7c7506397c1f31c",
+      "untyped_sha256": "3008b13bdb9121ff8ede77b808f5ada6b6edcbd95a2ab21149d2ca06f192f641",
+      "raw_bytes": 19718
+    },
+    {
+      "original_module": "shlex",
+      "analysis_module": "corpus_shlex",
+      "raw_sha256": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+      "untyped_sha256": "f624674017f3621972c5eb5b62063fb61d68268cfaddc01bd734725e71536040",
+      "raw_bytes": 13353
+    },
+    {
+      "original_module": "colorsys",
+      "analysis_module": "corpus_colorsys",
+      "raw_sha256": "65e3dfbf7bad61d4d7d7731a69dd7e75a347fd350d91327a51010a94e6fd2f1d",
+      "untyped_sha256": "c15f731ea86cfc20967ca03a45b3d18f969a9be0b82adf260f51d99b0cfdbfca",
+      "raw_bytes": 4062
+    },
+    {
+      "original_module": "quopri",
+      "analysis_module": "corpus_quopri",
+      "raw_sha256": "a1cd7f3b22033d32151209886cc855d4b71cc4c83530769f920097582339013a",
+      "untyped_sha256": "01ec631e01080c0bb7fd1db43917a88de6d7ce1c7c6a998ffbaf474b2201bc3e",
+      "raw_bytes": 7184
+    },
+    {
+      "original_module": "difflib",
+      "analysis_module": "corpus_difflib",
+      "raw_sha256": "3eb2d371b4a171b063921de6bbf115108bc39de8bf72866315868ce2599213b7",
+      "untyped_sha256": "90527e64bc0ab3639f7b210cd0470ce9dde6ab3bb966536d589346d4ca96919b",
+      "raw_bytes": 83368
+    },
+    {
+      "original_module": "statistics",
+      "analysis_module": "corpus_statistics",
+      "raw_sha256": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6",
+      "untyped_sha256": "3f8bfc29af7bf50409099fb5911c132b9843a84ecb8113dc42622723726892b9",
+      "raw_bytes": 50227
+    }
+  ],
+  "all_eligible_slots": 446,
+  "selected_slots": 192,
+  "excluded_authors_example": "bm_math used only for compatibility preflight",
+  "files": {
+    "inputs/PYTHON_LICENSE.txt": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf",
+    "inputs/modules/corpus_colorsys.py": "c15f731ea86cfc20967ca03a45b3d18f969a9be0b82adf260f51d99b0cfdbfca",
+    "inputs/modules/corpus_difflib.py": "90527e64bc0ab3639f7b210cd0470ce9dde6ab3bb966536d589346d4ca96919b",
+    "inputs/modules/corpus_quopri.py": "01ec631e01080c0bb7fd1db43917a88de6d7ce1c7c6a998ffbaf474b2201bc3e",
+    "inputs/modules/corpus_shlex.py": "f624674017f3621972c5eb5b62063fb61d68268cfaddc01bd734725e71536040",
+    "inputs/modules/corpus_statistics.py": "3f8bfc29af7bf50409099fb5911c132b9843a84ecb8113dc42622723726892b9",
+    "inputs/modules/corpus_textwrap.py": "3008b13bdb9121ff8ede77b808f5ada6b6edcbd95a2ab21149d2ca06f192f641",
+    "inputs/raw/colorsys.py": "65e3dfbf7bad61d4d7d7731a69dd7e75a347fd350d91327a51010a94e6fd2f1d",
+    "inputs/raw/difflib.py": "3eb2d371b4a171b063921de6bbf115108bc39de8bf72866315868ce2599213b7",
+    "inputs/raw/quopri.py": "a1cd7f3b22033d32151209886cc855d4b71cc4c83530769f920097582339013a",
+    "inputs/raw/shlex.py": "f927227de5ba5b1b2bdd75e3d9c8cb72b602b3bba3cc8edbf8fb554de0dc1fd7",
+    "inputs/raw/statistics.py": "5845851a5833a1436bfdfd19001f7cd6b4d95a438b76c47162897106d29449c6",
+    "inputs/raw/textwrap.py": "62867e40cdea6669b361f72af4d7daf0359f207c92cbeddfc7c7506397c1f31c",
+    "inputs/slots.json": "7a626b139bf661b98f0cb64d59626aae5713620051c86414f9cc6dcfc2c4353f"
+  }
+}

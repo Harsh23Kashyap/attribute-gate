@@ -1,0 +1,8 @@
+{
+  "module": "corpus_quopri",
+  "arm": "coverage-first",
+  "files": {
+    "predictions.json": "92aa9830d9c1d0debaab7c725c3251518f1c833da037e8e63510105dec5b4497",
+    "queries.json": "46a4dcb19fe61493025141cd704aecc1389d9e391c50c11268ec3e698e7b3c13"
+  }
+}

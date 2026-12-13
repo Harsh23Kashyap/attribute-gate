@@ -1,0 +1,97 @@
+{
+    "corpus_shlex": {
+        "global": {
+            "split": {
+                "s": [],
+                "comments": [
+                    "builtins.bool"
+                ],
+                "posix": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "join": {
+                "split_command": [
+                    "typing.Iterable[typing.Any]"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "quote": {
+                "s": [
+                    "types.CodeType"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "_print_tokens": {
+                "lexer": [
+                    "corpus_shlex.shlex"
+                ],
+                "return": []
+            }
+        },
+        "shlex": {
+            "__init__": {
+                "instream": [],
+                "infile": [],
+                "posix": [
+                    "builtins.bool"
+                ],
+                "punctuation_chars": [],
+                "return": []
+            },
+            "punctuation_chars": {
+                "return": []
+            },
+            "push_token": {
+                "tok": [
+                    "builtins.object"
+                ],
+                "return": []
+            },
+            "push_source": {
+                "newstream": [],
+                "newfile": [],
+                "return": []
+            },
+            "pop_source": {
+                "return": []
+            },
+            "get_token": {
+                "return": []
+            },
+            "read_token": {
+                "return": []
+            },
+            "sourcehook": {
+                "newfile": [
+                    "typing.Sequence[typing.Any]"
+                ],
+                "return": [
+                    "builtins.tuple[typing.Sequence[typing.Any], typing.Any]"
+                ]
+            },
+            "error_leader": {
+                "infile": [],
+                "lineno": [],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__iter__": {
+                "return": [
+                    "corpus_shlex.shlex"
+                ]
+            },
+            "__next__": {
+                "return": []
+            }
+        }
+    }
+}

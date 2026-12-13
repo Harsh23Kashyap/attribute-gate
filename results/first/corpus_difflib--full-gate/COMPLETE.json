@@ -1,0 +1,8 @@
+{
+  "module": "corpus_difflib",
+  "arm": "full-gate",
+  "files": {
+    "predictions.json": "1d02f5c61c0a35858d0846314f8a7b39b9a7715ccfe439d31bf48413b5c876ae",
+    "queries.json": "e63c71099eccf8378d10e35bac57fc75948fd598ddbb76d20a4eaeb2ce45c4b9"
+  }
+}

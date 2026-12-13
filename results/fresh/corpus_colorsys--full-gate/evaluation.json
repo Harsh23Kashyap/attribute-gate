@@ -1,0 +1,305 @@
+{
+  "arm": "full-gate",
+  "module": "corpus_colorsys",
+  "results": [
+    {
+      "annotated": {
+        "diagnostics": [],
+        "exit_status": 0,
+        "stderr": "",
+        "stdout": ""
+      },
+      "annotated_source": "\"\"\"Conversion functions between RGB and other color systems.\n\nThis modules provides two functions for each color system ABC:\n\n  rgb_to_abc(r, g, b) --> a, b, c\n  abc_to_rgb(a, b, c) --> r, g, b\n\nAll inputs and outputs are triples of floats in the range [0.0...1.0]\n(with the exception of I and Q, which covers a slightly larger range).\nInputs outside the valid range may cause exceptions or invalid outputs.\n\nSupported color systems:\nRGB: Red, Green, Blue components\nYIQ: Luminance, Chrominance (used by composite video signals)\nHLS: Hue, Luminance, Saturation\nHSV: Hue, Saturation, Value\n\"\"\"\nimport builtins\nimport typing\n__all__ = ['rgb_to_yiq', 'yiq_to_rgb', 'rgb_to_hls', 'hls_to_rgb', 'rgb_to_hsv', 'hsv_to_rgb']\nONE_THIRD = 1.0 / 3.0\nONE_SIXTH = 1.0 / 6.0\nTWO_THIRD = 2.0 / 3.0\n\ndef rgb_to_yiq(r, g, b):\n    y = 0.3 * r + 0.59 * g + 0.11 * b\n    i = 0.74 * (r - y) - 0.27 * (b - y)\n    q = 0.48 * (r - y) + 0.41 * (b - y)\n    return (y, i, q)\n\ndef yiq_to_rgb(y, i, q):\n    r = y + 0.9468822170900693 * i + 0.6235565819861433 * q\n    g = y - 0.27478764629897834 * i - 0.6356910791873801 * q\n    b = y - 1.1085450346420322 * i + 1.7090069284064666 * q\n    if r < 0.0:\n        r = 0.0\n    if g < 0.0:\n        g = 0.0\n    if b < 0.0:\n        b = 0.0\n    if r > 1.0:\n        r = 1.0\n    if g > 1.0:\n        g = 1.0\n    if b > 1.0:\n        b = 1.0\n    return (r, g, b)\n\ndef rgb_to_hls(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    sumc = maxc + minc\n    rangec = maxc - minc\n    l = sumc / 2.0\n    if minc == maxc:\n        return (0.0, l, 0.0)\n    if l <= 0.5:\n        s = rangec / sumc\n    else:\n        s = rangec / (2.0 - maxc - minc)\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, l, s)\n\ndef hls_to_rgb(h, l, s) -> builtins.tuple[typing.Any, typing.Any, typing.Any]:\n    if s == 0.0:\n        return (l, l, l)\n    if l <= 0.5:\n        m2 = l * (1.0 + s)\n    else:\n        m2 = l + s - l * s\n    m1 = 2.0 * l - m2\n    return (_v(m1, m2, h + ONE_THIRD), _v(m1, m2, h), _v(m1, m2, h - ONE_THIRD))\n\ndef _v(m1, m2, hue):\n    hue = hue % 1.0\n    if hue < ONE_SIXTH:\n        return m1 + (m2 - m1) * hue * 6.0\n    if hue < 0.5:\n        return m2\n    if hue < TWO_THIRD:\n        return m1 + (m2 - m1) * (TWO_THIRD - hue) * 6.0\n    return m1\n\ndef rgb_to_hsv(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    rangec = maxc - minc\n    v = maxc\n    if minc == maxc:\n        return (0.0, 0.0, v)\n    s = rangec / maxc\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, s, v)\n\ndef hsv_to_rgb(h, s, v):\n    if s == 0.0:\n        return (v, v, v)\n    i = int(h * 6.0)\n    f = h * 6.0 - i\n    p = v * (1.0 - s)\n    q = v * (1.0 - s * f)\n    t = v * (1.0 - s * (1.0 - f))\n    i = i % 6\n    if i == 0:\n        return (v, t, p)\n    if i == 1:\n        return (q, v, p)\n    if i == 2:\n        return (p, v, t)\n    if i == 3:\n        return (p, q, v)\n    if i == 4:\n        return (t, p, v)\n    if i == 5:\n        return (v, p, q)\n",
+      "annotated_source_sha256": "517438fa2e4139bc9732ecb1f15d2901491b02f8e354a6e069c08203e4526012",
+      "baseline": {
+        "diagnostics": [],
+        "exit_status": 0,
+        "stderr": "",
+        "stdout": ""
+      },
+      "baseline_source": "\"\"\"Conversion functions between RGB and other color systems.\n\nThis modules provides two functions for each color system ABC:\n\n  rgb_to_abc(r, g, b) --> a, b, c\n  abc_to_rgb(a, b, c) --> r, g, b\n\nAll inputs and outputs are triples of floats in the range [0.0...1.0]\n(with the exception of I and Q, which covers a slightly larger range).\nInputs outside the valid range may cause exceptions or invalid outputs.\n\nSupported color systems:\nRGB: Red, Green, Blue components\nYIQ: Luminance, Chrominance (used by composite video signals)\nHLS: Hue, Luminance, Saturation\nHSV: Hue, Saturation, Value\n\"\"\"\nimport builtins\nimport typing\n__all__ = ['rgb_to_yiq', 'yiq_to_rgb', 'rgb_to_hls', 'hls_to_rgb', 'rgb_to_hsv', 'hsv_to_rgb']\nONE_THIRD = 1.0 / 3.0\nONE_SIXTH = 1.0 / 6.0\nTWO_THIRD = 2.0 / 3.0\n\ndef rgb_to_yiq(r, g, b):\n    y = 0.3 * r + 0.59 * g + 0.11 * b\n    i = 0.74 * (r - y) - 0.27 * (b - y)\n    q = 0.48 * (r - y) + 0.41 * (b - y)\n    return (y, i, q)\n\ndef yiq_to_rgb(y, i, q):\n    r = y + 0.9468822170900693 * i + 0.6235565819861433 * q\n    g = y - 0.27478764629897834 * i - 0.6356910791873801 * q\n    b = y - 1.1085450346420322 * i + 1.7090069284064666 * q\n    if r < 0.0:\n        r = 0.0\n    if g < 0.0:\n        g = 0.0\n    if b < 0.0:\n        b = 0.0\n    if r > 1.0:\n        r = 1.0\n    if g > 1.0:\n        g = 1.0\n    if b > 1.0:\n        b = 1.0\n    return (r, g, b)\n\ndef rgb_to_hls(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    sumc = maxc + minc\n    rangec = maxc - minc\n    l = sumc / 2.0\n    if minc == maxc:\n        return (0.0, l, 0.0)\n    if l <= 0.5:\n        s = rangec / sumc\n    else:\n        s = rangec / (2.0 - maxc - minc)\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, l, s)\n\ndef hls_to_rgb(h, l, s):\n    if s == 0.0:\n        return (l, l, l)\n    if l <= 0.5:\n        m2 = l * (1.0 + s)\n    else:\n        m2 = l + s - l * s\n    m1 = 2.0 * l - m2\n    return (_v(m1, m2, h + ONE_THIRD), _v(m1, m2, h), _v(m1, m2, h - ONE_THIRD))\n\ndef _v(m1, m2, hue):\n    hue = hue % 1.0\n    if hue < ONE_SIXTH:\n        return m1 + (m2 - m1) * hue * 6.0\n    if hue < 0.5:\n        return m2\n    if hue < TWO_THIRD:\n        return m1 + (m2 - m1) * (TWO_THIRD - hue) * 6.0\n    return m1\n\ndef rgb_to_hsv(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    rangec = maxc - minc\n    v = maxc\n    if minc == maxc:\n        return (0.0, 0.0, v)\n    s = rangec / maxc\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, s, v)\n\ndef hsv_to_rgb(h, s, v):\n    if s == 0.0:\n        return (v, v, v)\n    i = int(h * 6.0)\n    f = h * 6.0 - i\n    p = v * (1.0 - s)\n    q = v * (1.0 - s * f)\n    t = v * (1.0 - s * (1.0 - f))\n    i = i % 6\n    if i == 0:\n        return (v, t, p)\n    if i == 1:\n        return (q, v, p)\n    if i == 2:\n        return (p, v, t)\n    if i == 3:\n        return (p, q, v)\n    if i == 4:\n        return (t, p, v)\n    if i == 5:\n        return (v, p, q)\n",
+      "baseline_source_sha256": "85c20fdc611d65f2af11f0acb6e3621fb56d1532bb1bd31e587d6aa3d245558b",
+      "imports": [
+        "builtins",
+        "typing"
+      ],
+      "nested_any": true,
+      "new_diagnostics": [],
+      "no_new_errors": true,
+      "prediction": "builtins.tuple[typing.Any, typing.Any, typing.Any]",
+      "slot": {
+        "class": "global",
+        "function": "hls_to_rgb",
+        "id": "corpus_colorsys|global|hls_to_rgb|return",
+        "line": 71,
+        "module": "corpus_colorsys",
+        "selection_hash": "0d6bdccbd7176214b3bd0fa075426bf9036723360dbf80a2e24c040c441a3f87",
+        "slot": "return"
+      },
+      "state": "checked",
+      "zero_errors": true
+    },
+    {
+      "new_diagnostics": [],
+      "prediction": "",
+      "slot": {
+        "class": "global",
+        "function": "rgb_to_hls",
+        "id": "corpus_colorsys|global|rgb_to_hls|r",
+        "line": 47,
+        "module": "corpus_colorsys",
+        "selection_hash": "0f412f57b9461069cec1ef8fd7c2871c95a653d5b499bda64f25d209ca479742",
+        "slot": "r"
+      },
+      "state": "abstained"
+    },
+    {
+      "annotated": {
+        "diagnostics": [],
+        "exit_status": 0,
+        "stderr": "",
+        "stdout": ""
+      },
+      "annotated_source": "\"\"\"Conversion functions between RGB and other color systems.\n\nThis modules provides two functions for each color system ABC:\n\n  rgb_to_abc(r, g, b) --> a, b, c\n  abc_to_rgb(a, b, c) --> r, g, b\n\nAll inputs and outputs are triples of floats in the range [0.0...1.0]\n(with the exception of I and Q, which covers a slightly larger range).\nInputs outside the valid range may cause exceptions or invalid outputs.\n\nSupported color systems:\nRGB: Red, Green, Blue components\nYIQ: Luminance, Chrominance (used by composite video signals)\nHLS: Hue, Luminance, Saturation\nHSV: Hue, Saturation, Value\n\"\"\"\nimport numbers\n__all__ = ['rgb_to_yiq', 'yiq_to_rgb', 'rgb_to_hls', 'hls_to_rgb', 'rgb_to_hsv', 'hsv_to_rgb']\nONE_THIRD = 1.0 / 3.0\nONE_SIXTH = 1.0 / 6.0\nTWO_THIRD = 2.0 / 3.0\n\ndef rgb_to_yiq(r, g, b):\n    y = 0.3 * r + 0.59 * g + 0.11 * b\n    i = 0.74 * (r - y) - 0.27 * (b - y)\n    q = 0.48 * (r - y) + 0.41 * (b - y)\n    return (y, i, q)\n\ndef yiq_to_rgb(y, i, q):\n    r = y + 0.9468822170900693 * i + 0.6235565819861433 * q\n    g = y - 0.27478764629897834 * i - 0.6356910791873801 * q\n    b = y - 1.1085450346420322 * i + 1.7090069284064666 * q\n    if r < 0.0:\n        r = 0.0\n    if g < 0.0:\n        g = 0.0\n    if b < 0.0:\n        b = 0.0\n    if r > 1.0:\n        r = 1.0\n    if g > 1.0:\n        g = 1.0\n    if b > 1.0:\n        b = 1.0\n    return (r, g, b)\n\ndef rgb_to_hls(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    sumc = maxc + minc\n    rangec = maxc - minc\n    l = sumc / 2.0\n    if minc == maxc:\n        return (0.0, l, 0.0)\n    if l <= 0.5:\n        s = rangec / sumc\n    else:\n        s = rangec / (2.0 - maxc - minc)\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, l, s)\n\ndef hls_to_rgb(h, l, s):\n    if s == 0.0:\n        return (l, l, l)\n    if l <= 0.5:\n        m2 = l * (1.0 + s)\n    else:\n        m2 = l + s - l * s\n    m1 = 2.0 * l - m2\n    return (_v(m1, m2, h + ONE_THIRD), _v(m1, m2, h), _v(m1, m2, h - ONE_THIRD))\n\ndef _v(m1, m2: numbers.Complex, hue):\n    hue = hue % 1.0\n    if hue < ONE_SIXTH:\n        return m1 + (m2 - m1) * hue * 6.0\n    if hue < 0.5:\n        return m2\n    if hue < TWO_THIRD:\n        return m1 + (m2 - m1) * (TWO_THIRD - hue) * 6.0\n    return m1\n\ndef rgb_to_hsv(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    rangec = maxc - minc\n    v = maxc\n    if minc == maxc:\n        return (0.0, 0.0, v)\n    s = rangec / maxc\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, s, v)\n\ndef hsv_to_rgb(h, s, v):\n    if s == 0.0:\n        return (v, v, v)\n    i = int(h * 6.0)\n    f = h * 6.0 - i\n    p = v * (1.0 - s)\n    q = v * (1.0 - s * f)\n    t = v * (1.0 - s * (1.0 - f))\n    i = i % 6\n    if i == 0:\n        return (v, t, p)\n    if i == 1:\n        return (q, v, p)\n    if i == 2:\n        return (p, v, t)\n    if i == 3:\n        return (p, q, v)\n    if i == 4:\n        return (t, p, v)\n    if i == 5:\n        return (v, p, q)\n",
+      "annotated_source_sha256": "c81f9d2b1f898d1a65a8e28e96b5a1ea2537fa5b43c20a68bb71cc9a466cb842",
+      "baseline": {
+        "diagnostics": [],
+        "exit_status": 0,
+        "stderr": "",
+        "stdout": ""
+      },
+      "baseline_source": "\"\"\"Conversion functions between RGB and other color systems.\n\nThis modules provides two functions for each color system ABC:\n\n  rgb_to_abc(r, g, b) --> a, b, c\n  abc_to_rgb(a, b, c) --> r, g, b\n\nAll inputs and outputs are triples of floats in the range [0.0...1.0]\n(with the exception of I and Q, which covers a slightly larger range).\nInputs outside the valid range may cause exceptions or invalid outputs.\n\nSupported color systems:\nRGB: Red, Green, Blue components\nYIQ: Luminance, Chrominance (used by composite video signals)\nHLS: Hue, Luminance, Saturation\nHSV: Hue, Saturation, Value\n\"\"\"\nimport numbers\n__all__ = ['rgb_to_yiq', 'yiq_to_rgb', 'rgb_to_hls', 'hls_to_rgb', 'rgb_to_hsv', 'hsv_to_rgb']\nONE_THIRD = 1.0 / 3.0\nONE_SIXTH = 1.0 / 6.0\nTWO_THIRD = 2.0 / 3.0\n\ndef rgb_to_yiq(r, g, b):\n    y = 0.3 * r + 0.59 * g + 0.11 * b\n    i = 0.74 * (r - y) - 0.27 * (b - y)\n    q = 0.48 * (r - y) + 0.41 * (b - y)\n    return (y, i, q)\n\ndef yiq_to_rgb(y, i, q):\n    r = y + 0.9468822170900693 * i + 0.6235565819861433 * q\n    g = y - 0.27478764629897834 * i - 0.6356910791873801 * q\n    b = y - 1.1085450346420322 * i + 1.7090069284064666 * q\n    if r < 0.0:\n        r = 0.0\n    if g < 0.0:\n        g = 0.0\n    if b < 0.0:\n        b = 0.0\n    if r > 1.0:\n        r = 1.0\n    if g > 1.0:\n        g = 1.0\n    if b > 1.0:\n        b = 1.0\n    return (r, g, b)\n\ndef rgb_to_hls(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    sumc = maxc + minc\n    rangec = maxc - minc\n    l = sumc / 2.0\n    if minc == maxc:\n        return (0.0, l, 0.0)\n    if l <= 0.5:\n        s = rangec / sumc\n    else:\n        s = rangec / (2.0 - maxc - minc)\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, l, s)\n\ndef hls_to_rgb(h, l, s):\n    if s == 0.0:\n        return (l, l, l)\n    if l <= 0.5:\n        m2 = l * (1.0 + s)\n    else:\n        m2 = l + s - l * s\n    m1 = 2.0 * l - m2\n    return (_v(m1, m2, h + ONE_THIRD), _v(m1, m2, h), _v(m1, m2, h - ONE_THIRD))\n\ndef _v(m1, m2, hue):\n    hue = hue % 1.0\n    if hue < ONE_SIXTH:\n        return m1 + (m2 - m1) * hue * 6.0\n    if hue < 0.5:\n        return m2\n    if hue < TWO_THIRD:\n        return m1 + (m2 - m1) * (TWO_THIRD - hue) * 6.0\n    return m1\n\ndef rgb_to_hsv(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    rangec = maxc - minc\n    v = maxc\n    if minc == maxc:\n        return (0.0, 0.0, v)\n    s = rangec / maxc\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, s, v)\n\ndef hsv_to_rgb(h, s, v):\n    if s == 0.0:\n        return (v, v, v)\n    i = int(h * 6.0)\n    f = h * 6.0 - i\n    p = v * (1.0 - s)\n    q = v * (1.0 - s * f)\n    t = v * (1.0 - s * (1.0 - f))\n    i = i % 6\n    if i == 0:\n        return (v, t, p)\n    if i == 1:\n        return (q, v, p)\n    if i == 2:\n        return (p, v, t)\n    if i == 3:\n        return (p, q, v)\n    if i == 4:\n        return (t, p, v)\n    if i == 5:\n        return (v, p, q)\n",
+      "baseline_source_sha256": "c680c2e1c20597cec6340da30f8d8ed73d92b0c70fa27290da91361e2a375e6b",
+      "imports": [
+        "numbers"
+      ],
+      "nested_any": false,
+      "new_diagnostics": [],
+      "no_new_errors": true,
+      "prediction": "numbers.Complex",
+      "slot": {
+        "class": "global",
+        "function": "_v",
+        "id": "corpus_colorsys|global|_v|m2",
+        "line": 81,
+        "module": "corpus_colorsys",
+        "selection_hash": "128c3d8260533c0b9c976f9dd6f8212f8d4476ac1776de1dcca080044b259995",
+        "slot": "m2"
+      },
+      "state": "checked",
+      "zero_errors": true
+    },
+    {
+      "new_diagnostics": [],
+      "prediction": "",
+      "slot": {
+        "class": "global",
+        "function": "rgb_to_hls",
+        "id": "corpus_colorsys|global|rgb_to_hls|g",
+        "line": 47,
+        "module": "corpus_colorsys",
+        "selection_hash": "1b601c84199b10b50d828fc86b7a2bfaeb23a8a7d0016e25be778ce28f852918",
+        "slot": "g"
+      },
+      "state": "abstained"
+    },
+    {
+      "new_diagnostics": [],
+      "prediction": "",
+      "slot": {
+        "class": "global",
+        "function": "rgb_to_hls",
+        "id": "corpus_colorsys|global|rgb_to_hls|b",
+        "line": 47,
+        "module": "corpus_colorsys",
+        "selection_hash": "24f3ef0d15c485bce793261ba425f6df193097f3b3ec2c83f2ff199de1ead01a",
+        "slot": "b"
+      },
+      "state": "abstained"
+    },
+    {
+      "new_diagnostics": [],
+      "prediction": "",
+      "slot": {
+        "class": "global",
+        "function": "rgb_to_hsv",
+        "id": "corpus_colorsys|global|rgb_to_hsv|r",
+        "line": 91,
+        "module": "corpus_colorsys",
+        "selection_hash": "304d3d0d0501a989e2d3aafeafafb2715dd48ec493725816f1735053dee6760e",
+        "slot": "r"
+      },
+      "state": "abstained"
+    },
+    {
+      "new_diagnostics": [],
+      "prediction": "",
+      "slot": {
+        "class": "global",
+        "function": "yiq_to_rgb",
+        "id": "corpus_colorsys|global|yiq_to_rgb|q",
+        "line": 29,
+        "module": "corpus_colorsys",
+        "selection_hash": "3766b1211c9a4f8c75826eb495d6d52f7c4d22ba1eea9a174832cd8af07f44e0",
+        "slot": "q"
+      },
+      "state": "abstained"
+    },
+    {
+      "annotated": {
+        "diagnostics": [],
+        "exit_status": 0,
+        "stderr": "",
+        "stdout": ""
+      },
+      "annotated_source": "\"\"\"Conversion functions between RGB and other color systems.\n\nThis modules provides two functions for each color system ABC:\n\n  rgb_to_abc(r, g, b) --> a, b, c\n  abc_to_rgb(a, b, c) --> r, g, b\n\nAll inputs and outputs are triples of floats in the range [0.0...1.0]\n(with the exception of I and Q, which covers a slightly larger range).\nInputs outside the valid range may cause exceptions or invalid outputs.\n\nSupported color systems:\nRGB: Red, Green, Blue components\nYIQ: Luminance, Chrominance (used by composite video signals)\nHLS: Hue, Luminance, Saturation\nHSV: Hue, Saturation, Value\n\"\"\"\nimport builtins\n__all__ = ['rgb_to_yiq', 'yiq_to_rgb', 'rgb_to_hls', 'hls_to_rgb', 'rgb_to_hsv', 'hsv_to_rgb']\nONE_THIRD = 1.0 / 3.0\nONE_SIXTH = 1.0 / 6.0\nTWO_THIRD = 2.0 / 3.0\n\ndef rgb_to_yiq(r, g, b):\n    y = 0.3 * r + 0.59 * g + 0.11 * b\n    i = 0.74 * (r - y) - 0.27 * (b - y)\n    q = 0.48 * (r - y) + 0.41 * (b - y)\n    return (y, i, q)\n\ndef yiq_to_rgb(y, i, q):\n    r = y + 0.9468822170900693 * i + 0.6235565819861433 * q\n    g = y - 0.27478764629897834 * i - 0.6356910791873801 * q\n    b = y - 1.1085450346420322 * i + 1.7090069284064666 * q\n    if r < 0.0:\n        r = 0.0\n    if g < 0.0:\n        g = 0.0\n    if b < 0.0:\n        b = 0.0\n    if r > 1.0:\n        r = 1.0\n    if g > 1.0:\n        g = 1.0\n    if b > 1.0:\n        b = 1.0\n    return (r, g, b)\n\ndef rgb_to_hls(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    sumc = maxc + minc\n    rangec = maxc - minc\n    l = sumc / 2.0\n    if minc == maxc:\n        return (0.0, l, 0.0)\n    if l <= 0.5:\n        s = rangec / sumc\n    else:\n        s = rangec / (2.0 - maxc - minc)\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, l, s)\n\ndef hls_to_rgb(h, l, s):\n    if s == 0.0:\n        return (l, l, l)\n    if l <= 0.5:\n        m2 = l * (1.0 + s)\n    else:\n        m2 = l + s - l * s\n    m1 = 2.0 * l - m2\n    return (_v(m1, m2, h + ONE_THIRD), _v(m1, m2, h), _v(m1, m2, h - ONE_THIRD))\n\ndef _v(m1, m2, hue):\n    hue = hue % 1.0\n    if hue < ONE_SIXTH:\n        return m1 + (m2 - m1) * hue * 6.0\n    if hue < 0.5:\n        return m2\n    if hue < TWO_THIRD:\n        return m1 + (m2 - m1) * (TWO_THIRD - hue) * 6.0\n    return m1\n\ndef rgb_to_hsv(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    rangec = maxc - minc\n    v = maxc\n    if minc == maxc:\n        return (0.0, 0.0, v)\n    s = rangec / maxc\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, s, v)\n\ndef hsv_to_rgb(h, s, v: builtins.tuple):\n    if s == 0.0:\n        return (v, v, v)\n    i = int(h * 6.0)\n    f = h * 6.0 - i\n    p = v * (1.0 - s)\n    q = v * (1.0 - s * f)\n    t = v * (1.0 - s * (1.0 - f))\n    i = i % 6\n    if i == 0:\n        return (v, t, p)\n    if i == 1:\n        return (q, v, p)\n    if i == 2:\n        return (p, v, t)\n    if i == 3:\n        return (p, q, v)\n    if i == 4:\n        return (t, p, v)\n    if i == 5:\n        return (v, p, q)\n",
+      "annotated_source_sha256": "99770657982fdf42c04d05452d4142e573f3882339a1279138f9556ef7bebb19",
+      "baseline": {
+        "diagnostics": [],
+        "exit_status": 0,
+        "stderr": "",
+        "stdout": ""
+      },
+      "baseline_source": "\"\"\"Conversion functions between RGB and other color systems.\n\nThis modules provides two functions for each color system ABC:\n\n  rgb_to_abc(r, g, b) --> a, b, c\n  abc_to_rgb(a, b, c) --> r, g, b\n\nAll inputs and outputs are triples of floats in the range [0.0...1.0]\n(with the exception of I and Q, which covers a slightly larger range).\nInputs outside the valid range may cause exceptions or invalid outputs.\n\nSupported color systems:\nRGB: Red, Green, Blue components\nYIQ: Luminance, Chrominance (used by composite video signals)\nHLS: Hue, Luminance, Saturation\nHSV: Hue, Saturation, Value\n\"\"\"\nimport builtins\n__all__ = ['rgb_to_yiq', 'yiq_to_rgb', 'rgb_to_hls', 'hls_to_rgb', 'rgb_to_hsv', 'hsv_to_rgb']\nONE_THIRD = 1.0 / 3.0\nONE_SIXTH = 1.0 / 6.0\nTWO_THIRD = 2.0 / 3.0\n\ndef rgb_to_yiq(r, g, b):\n    y = 0.3 * r + 0.59 * g + 0.11 * b\n    i = 0.74 * (r - y) - 0.27 * (b - y)\n    q = 0.48 * (r - y) + 0.41 * (b - y)\n    return (y, i, q)\n\ndef yiq_to_rgb(y, i, q):\n    r = y + 0.9468822170900693 * i + 0.6235565819861433 * q\n    g = y - 0.27478764629897834 * i - 0.6356910791873801 * q\n    b = y - 1.1085450346420322 * i + 1.7090069284064666 * q\n    if r < 0.0:\n        r = 0.0\n    if g < 0.0:\n        g = 0.0\n    if b < 0.0:\n        b = 0.0\n    if r > 1.0:\n        r = 1.0\n    if g > 1.0:\n        g = 1.0\n    if b > 1.0:\n        b = 1.0\n    return (r, g, b)\n\ndef rgb_to_hls(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    sumc = maxc + minc\n    rangec = maxc - minc\n    l = sumc / 2.0\n    if minc == maxc:\n        return (0.0, l, 0.0)\n    if l <= 0.5:\n        s = rangec / sumc\n    else:\n        s = rangec / (2.0 - maxc - minc)\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, l, s)\n\ndef hls_to_rgb(h, l, s):\n    if s == 0.0:\n        return (l, l, l)\n    if l <= 0.5:\n        m2 = l * (1.0 + s)\n    else:\n        m2 = l + s - l * s\n    m1 = 2.0 * l - m2\n    return (_v(m1, m2, h + ONE_THIRD), _v(m1, m2, h), _v(m1, m2, h - ONE_THIRD))\n\ndef _v(m1, m2, hue):\n    hue = hue % 1.0\n    if hue < ONE_SIXTH:\n        return m1 + (m2 - m1) * hue * 6.0\n    if hue < 0.5:\n        return m2\n    if hue < TWO_THIRD:\n        return m1 + (m2 - m1) * (TWO_THIRD - hue) * 6.0\n    return m1\n\ndef rgb_to_hsv(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    rangec = maxc - minc\n    v = maxc\n    if minc == maxc:\n        return (0.0, 0.0, v)\n    s = rangec / maxc\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, s, v)\n\ndef hsv_to_rgb(h, s, v):\n    if s == 0.0:\n        return (v, v, v)\n    i = int(h * 6.0)\n    f = h * 6.0 - i\n    p = v * (1.0 - s)\n    q = v * (1.0 - s * f)\n    t = v * (1.0 - s * (1.0 - f))\n    i = i % 6\n    if i == 0:\n        return (v, t, p)\n    if i == 1:\n        return (q, v, p)\n    if i == 2:\n        return (p, v, t)\n    if i == 3:\n        return (p, q, v)\n    if i == 4:\n        return (t, p, v)\n    if i == 5:\n        return (v, p, q)\n",
+      "baseline_source_sha256": "3683f382412e86a99e76acf8f2bb6c8f3387f5a3cf198a29a1ca66127aeab39e",
+      "imports": [
+        "builtins"
+      ],
+      "nested_any": false,
+      "new_diagnostics": [],
+      "no_new_errors": true,
+      "prediction": "builtins.tuple",
+      "slot": {
+        "class": "global",
+        "function": "hsv_to_rgb",
+        "id": "corpus_colorsys|global|hsv_to_rgb|v",
+        "line": 111,
+        "module": "corpus_colorsys",
+        "selection_hash": "432e690c857b611d9aeab7b634b7532081f6c1ce45dcc8104486c97cea734a54",
+        "slot": "v"
+      },
+      "state": "checked",
+      "zero_errors": true
+    },
+    {
+      "new_diagnostics": [],
+      "prediction": "",
+      "slot": {
+        "class": "global",
+        "function": "yiq_to_rgb",
+        "id": "corpus_colorsys|global|yiq_to_rgb|i",
+        "line": 29,
+        "module": "corpus_colorsys",
+        "selection_hash": "49cbb5d6894950cbe9866a2a4583dbada0e91cb84d5297687ae27c92c0a64088",
+        "slot": "i"
+      },
+      "state": "abstained"
+    },
+    {
+      "annotated": {
+        "diagnostics": [
+          {
+            "code": "operator",
+            "line": 115,
+            "message": "Unsupported operand types for * (\"tuple[Any, ...]\" and \"float\")"
+          },
+          {
+            "code": "operator",
+            "line": 116,
+            "message": "Unsupported operand types for * (\"tuple[Any, ...]\" and \"float\")"
+          }
+        ],
+        "exit_status": 1,
+        "stderr": "",
+        "stdout": "<module.py>:115: error: Unsupported operand types for * (\"tuple[Any, ...]\" and \"float\")  [operator]\n<module.py>:116: error: Unsupported operand types for * (\"tuple[Any, ...]\" and \"float\")  [operator]\n"
+      },
+      "annotated_source": "\"\"\"Conversion functions between RGB and other color systems.\n\nThis modules provides two functions for each color system ABC:\n\n  rgb_to_abc(r, g, b) --> a, b, c\n  abc_to_rgb(a, b, c) --> r, g, b\n\nAll inputs and outputs are triples of floats in the range [0.0...1.0]\n(with the exception of I and Q, which covers a slightly larger range).\nInputs outside the valid range may cause exceptions or invalid outputs.\n\nSupported color systems:\nRGB: Red, Green, Blue components\nYIQ: Luminance, Chrominance (used by composite video signals)\nHLS: Hue, Luminance, Saturation\nHSV: Hue, Saturation, Value\n\"\"\"\nimport builtins\n__all__ = ['rgb_to_yiq', 'yiq_to_rgb', 'rgb_to_hls', 'hls_to_rgb', 'rgb_to_hsv', 'hsv_to_rgb']\nONE_THIRD = 1.0 / 3.0\nONE_SIXTH = 1.0 / 6.0\nTWO_THIRD = 2.0 / 3.0\n\ndef rgb_to_yiq(r, g, b):\n    y = 0.3 * r + 0.59 * g + 0.11 * b\n    i = 0.74 * (r - y) - 0.27 * (b - y)\n    q = 0.48 * (r - y) + 0.41 * (b - y)\n    return (y, i, q)\n\ndef yiq_to_rgb(y, i, q):\n    r = y + 0.9468822170900693 * i + 0.6235565819861433 * q\n    g = y - 0.27478764629897834 * i - 0.6356910791873801 * q\n    b = y - 1.1085450346420322 * i + 1.7090069284064666 * q\n    if r < 0.0:\n        r = 0.0\n    if g < 0.0:\n        g = 0.0\n    if b < 0.0:\n        b = 0.0\n    if r > 1.0:\n        r = 1.0\n    if g > 1.0:\n        g = 1.0\n    if b > 1.0:\n        b = 1.0\n    return (r, g, b)\n\ndef rgb_to_hls(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    sumc = maxc + minc\n    rangec = maxc - minc\n    l = sumc / 2.0\n    if minc == maxc:\n        return (0.0, l, 0.0)\n    if l <= 0.5:\n        s = rangec / sumc\n    else:\n        s = rangec / (2.0 - maxc - minc)\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, l, s)\n\ndef hls_to_rgb(h, l, s):\n    if s == 0.0:\n        return (l, l, l)\n    if l <= 0.5:\n        m2 = l * (1.0 + s)\n    else:\n        m2 = l + s - l * s\n    m1 = 2.0 * l - m2\n    return (_v(m1, m2, h + ONE_THIRD), _v(m1, m2, h), _v(m1, m2, h - ONE_THIRD))\n\ndef _v(m1, m2, hue):\n    hue = hue % 1.0\n    if hue < ONE_SIXTH:\n        return m1 + (m2 - m1) * hue * 6.0\n    if hue < 0.5:\n        return m2\n    if hue < TWO_THIRD:\n        return m1 + (m2 - m1) * (TWO_THIRD - hue) * 6.0\n    return m1\n\ndef rgb_to_hsv(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    rangec = maxc - minc\n    v = maxc\n    if minc == maxc:\n        return (0.0, 0.0, v)\n    s = rangec / maxc\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, s, v)\n\ndef hsv_to_rgb(h: builtins.tuple, s, v):\n    if s == 0.0:\n        return (v, v, v)\n    i = int(h * 6.0)\n    f = h * 6.0 - i\n    p = v * (1.0 - s)\n    q = v * (1.0 - s * f)\n    t = v * (1.0 - s * (1.0 - f))\n    i = i % 6\n    if i == 0:\n        return (v, t, p)\n    if i == 1:\n        return (q, v, p)\n    if i == 2:\n        return (p, v, t)\n    if i == 3:\n        return (p, q, v)\n    if i == 4:\n        return (t, p, v)\n    if i == 5:\n        return (v, p, q)\n",
+      "annotated_source_sha256": "3664bd6bd34115995ddc8612ba1d4d9ee60aebe7fb8d276e0a30a3ea1989d307",
+      "baseline": {
+        "diagnostics": [],
+        "exit_status": 0,
+        "stderr": "",
+        "stdout": ""
+      },
+      "baseline_source": "\"\"\"Conversion functions between RGB and other color systems.\n\nThis modules provides two functions for each color system ABC:\n\n  rgb_to_abc(r, g, b) --> a, b, c\n  abc_to_rgb(a, b, c) --> r, g, b\n\nAll inputs and outputs are triples of floats in the range [0.0...1.0]\n(with the exception of I and Q, which covers a slightly larger range).\nInputs outside the valid range may cause exceptions or invalid outputs.\n\nSupported color systems:\nRGB: Red, Green, Blue components\nYIQ: Luminance, Chrominance (used by composite video signals)\nHLS: Hue, Luminance, Saturation\nHSV: Hue, Saturation, Value\n\"\"\"\nimport builtins\n__all__ = ['rgb_to_yiq', 'yiq_to_rgb', 'rgb_to_hls', 'hls_to_rgb', 'rgb_to_hsv', 'hsv_to_rgb']\nONE_THIRD = 1.0 / 3.0\nONE_SIXTH = 1.0 / 6.0\nTWO_THIRD = 2.0 / 3.0\n\ndef rgb_to_yiq(r, g, b):\n    y = 0.3 * r + 0.59 * g + 0.11 * b\n    i = 0.74 * (r - y) - 0.27 * (b - y)\n    q = 0.48 * (r - y) + 0.41 * (b - y)\n    return (y, i, q)\n\ndef yiq_to_rgb(y, i, q):\n    r = y + 0.9468822170900693 * i + 0.6235565819861433 * q\n    g = y - 0.27478764629897834 * i - 0.6356910791873801 * q\n    b = y - 1.1085450346420322 * i + 1.7090069284064666 * q\n    if r < 0.0:\n        r = 0.0\n    if g < 0.0:\n        g = 0.0\n    if b < 0.0:\n        b = 0.0\n    if r > 1.0:\n        r = 1.0\n    if g > 1.0:\n        g = 1.0\n    if b > 1.0:\n        b = 1.0\n    return (r, g, b)\n\ndef rgb_to_hls(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    sumc = maxc + minc\n    rangec = maxc - minc\n    l = sumc / 2.0\n    if minc == maxc:\n        return (0.0, l, 0.0)\n    if l <= 0.5:\n        s = rangec / sumc\n    else:\n        s = rangec / (2.0 - maxc - minc)\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, l, s)\n\ndef hls_to_rgb(h, l, s):\n    if s == 0.0:\n        return (l, l, l)\n    if l <= 0.5:\n        m2 = l * (1.0 + s)\n    else:\n        m2 = l + s - l * s\n    m1 = 2.0 * l - m2\n    return (_v(m1, m2, h + ONE_THIRD), _v(m1, m2, h), _v(m1, m2, h - ONE_THIRD))\n\ndef _v(m1, m2, hue):\n    hue = hue % 1.0\n    if hue < ONE_SIXTH:\n        return m1 + (m2 - m1) * hue * 6.0\n    if hue < 0.5:\n        return m2\n    if hue < TWO_THIRD:\n        return m1 + (m2 - m1) * (TWO_THIRD - hue) * 6.0\n    return m1\n\ndef rgb_to_hsv(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    rangec = maxc - minc\n    v = maxc\n    if minc == maxc:\n        return (0.0, 0.0, v)\n    s = rangec / maxc\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, s, v)\n\ndef hsv_to_rgb(h, s, v):\n    if s == 0.0:\n        return (v, v, v)\n    i = int(h * 6.0)\n    f = h * 6.0 - i\n    p = v * (1.0 - s)\n    q = v * (1.0 - s * f)\n    t = v * (1.0 - s * (1.0 - f))\n    i = i % 6\n    if i == 0:\n        return (v, t, p)\n    if i == 1:\n        return (q, v, p)\n    if i == 2:\n        return (p, v, t)\n    if i == 3:\n        return (p, q, v)\n    if i == 4:\n        return (t, p, v)\n    if i == 5:\n        return (v, p, q)\n",
+      "baseline_source_sha256": "3683f382412e86a99e76acf8f2bb6c8f3387f5a3cf198a29a1ca66127aeab39e",
+      "imports": [
+        "builtins"
+      ],
+      "nested_any": false,
+      "new_diagnostics": [
+        {
+          "code": "operator",
+          "line": 115,
+          "message": "Unsupported operand types for * (\"tuple[Any, ...]\" and \"float\")"
+        },
+        {
+          "code": "operator",
+          "line": 116,
+          "message": "Unsupported operand types for * (\"tuple[Any, ...]\" and \"float\")"
+        }
+      ],
+      "no_new_errors": false,
+      "prediction": "builtins.tuple",
+      "slot": {
+        "class": "global",
+        "function": "hsv_to_rgb",
+        "id": "corpus_colorsys|global|hsv_to_rgb|h",
+        "line": 111,
+        "module": "corpus_colorsys",
+        "selection_hash": "61fda61f8b1d5780f91dc3d48239cfea42a3e9a45a474ec5f14b331b1789c461",
+        "slot": "h"
+      },
+      "state": "checked",
+      "zero_errors": false
+    },
+    {
+      "annotated": {
+        "diagnostics": [
+          {
+            "code": "return",
+            "line": 112,
+            "message": "Missing return statement"
+          }
+        ],
+        "exit_status": 1,
+        "stderr": "",
+        "stdout": "<module.py>:112: error: Missing return statement  [return]\n"
+      },
+      "annotated_source": "\"\"\"Conversion functions between RGB and other color systems.\n\nThis modules provides two functions for each color system ABC:\n\n  rgb_to_abc(r, g, b) --> a, b, c\n  abc_to_rgb(a, b, c) --> r, g, b\n\nAll inputs and outputs are triples of floats in the range [0.0...1.0]\n(with the exception of I and Q, which covers a slightly larger range).\nInputs outside the valid range may cause exceptions or invalid outputs.\n\nSupported color systems:\nRGB: Red, Green, Blue components\nYIQ: Luminance, Chrominance (used by composite video signals)\nHLS: Hue, Luminance, Saturation\nHSV: Hue, Saturation, Value\n\"\"\"\nimport builtins\n__all__ = ['rgb_to_yiq', 'yiq_to_rgb', 'rgb_to_hls', 'hls_to_rgb', 'rgb_to_hsv', 'hsv_to_rgb']\nONE_THIRD = 1.0 / 3.0\nONE_SIXTH = 1.0 / 6.0\nTWO_THIRD = 2.0 / 3.0\n\ndef rgb_to_yiq(r, g, b):\n    y = 0.3 * r + 0.59 * g + 0.11 * b\n    i = 0.74 * (r - y) - 0.27 * (b - y)\n    q = 0.48 * (r - y) + 0.41 * (b - y)\n    return (y, i, q)\n\ndef yiq_to_rgb(y, i, q):\n    r = y + 0.9468822170900693 * i + 0.6235565819861433 * q\n    g = y - 0.27478764629897834 * i - 0.6356910791873801 * q\n    b = y - 1.1085450346420322 * i + 1.7090069284064666 * q\n    if r < 0.0:\n        r = 0.0\n    if g < 0.0:\n        g = 0.0\n    if b < 0.0:\n        b = 0.0\n    if r > 1.0:\n        r = 1.0\n    if g > 1.0:\n        g = 1.0\n    if b > 1.0:\n        b = 1.0\n    return (r, g, b)\n\ndef rgb_to_hls(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    sumc = maxc + minc\n    rangec = maxc - minc\n    l = sumc / 2.0\n    if minc == maxc:\n        return (0.0, l, 0.0)\n    if l <= 0.5:\n        s = rangec / sumc\n    else:\n        s = rangec / (2.0 - maxc - minc)\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, l, s)\n\ndef hls_to_rgb(h, l, s):\n    if s == 0.0:\n        return (l, l, l)\n    if l <= 0.5:\n        m2 = l * (1.0 + s)\n    else:\n        m2 = l + s - l * s\n    m1 = 2.0 * l - m2\n    return (_v(m1, m2, h + ONE_THIRD), _v(m1, m2, h), _v(m1, m2, h - ONE_THIRD))\n\ndef _v(m1, m2, hue):\n    hue = hue % 1.0\n    if hue < ONE_SIXTH:\n        return m1 + (m2 - m1) * hue * 6.0\n    if hue < 0.5:\n        return m2\n    if hue < TWO_THIRD:\n        return m1 + (m2 - m1) * (TWO_THIRD - hue) * 6.0\n    return m1\n\ndef rgb_to_hsv(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    rangec = maxc - minc\n    v = maxc\n    if minc == maxc:\n        return (0.0, 0.0, v)\n    s = rangec / maxc\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, s, v)\n\ndef hsv_to_rgb(h, s, v) -> builtins.tuple[builtins.tuple, builtins.tuple, builtins.tuple]:\n    if s == 0.0:\n        return (v, v, v)\n    i = int(h * 6.0)\n    f = h * 6.0 - i\n    p = v * (1.0 - s)\n    q = v * (1.0 - s * f)\n    t = v * (1.0 - s * (1.0 - f))\n    i = i % 6\n    if i == 0:\n        return (v, t, p)\n    if i == 1:\n        return (q, v, p)\n    if i == 2:\n        return (p, v, t)\n    if i == 3:\n        return (p, q, v)\n    if i == 4:\n        return (t, p, v)\n    if i == 5:\n        return (v, p, q)\n",
+      "annotated_source_sha256": "6101aca9c70d511739fae232caa86d715a8994a7ceb827ce4803cae4d5e1ca3c",
+      "baseline": {
+        "diagnostics": [],
+        "exit_status": 0,
+        "stderr": "",
+        "stdout": ""
+      },
+      "baseline_source": "\"\"\"Conversion functions between RGB and other color systems.\n\nThis modules provides two functions for each color system ABC:\n\n  rgb_to_abc(r, g, b) --> a, b, c\n  abc_to_rgb(a, b, c) --> r, g, b\n\nAll inputs and outputs are triples of floats in the range [0.0...1.0]\n(with the exception of I and Q, which covers a slightly larger range).\nInputs outside the valid range may cause exceptions or invalid outputs.\n\nSupported color systems:\nRGB: Red, Green, Blue components\nYIQ: Luminance, Chrominance (used by composite video signals)\nHLS: Hue, Luminance, Saturation\nHSV: Hue, Saturation, Value\n\"\"\"\nimport builtins\n__all__ = ['rgb_to_yiq', 'yiq_to_rgb', 'rgb_to_hls', 'hls_to_rgb', 'rgb_to_hsv', 'hsv_to_rgb']\nONE_THIRD = 1.0 / 3.0\nONE_SIXTH = 1.0 / 6.0\nTWO_THIRD = 2.0 / 3.0\n\ndef rgb_to_yiq(r, g, b):\n    y = 0.3 * r + 0.59 * g + 0.11 * b\n    i = 0.74 * (r - y) - 0.27 * (b - y)\n    q = 0.48 * (r - y) + 0.41 * (b - y)\n    return (y, i, q)\n\ndef yiq_to_rgb(y, i, q):\n    r = y + 0.9468822170900693 * i + 0.6235565819861433 * q\n    g = y - 0.27478764629897834 * i - 0.6356910791873801 * q\n    b = y - 1.1085450346420322 * i + 1.7090069284064666 * q\n    if r < 0.0:\n        r = 0.0\n    if g < 0.0:\n        g = 0.0\n    if b < 0.0:\n        b = 0.0\n    if r > 1.0:\n        r = 1.0\n    if g > 1.0:\n        g = 1.0\n    if b > 1.0:\n        b = 1.0\n    return (r, g, b)\n\ndef rgb_to_hls(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    sumc = maxc + minc\n    rangec = maxc - minc\n    l = sumc / 2.0\n    if minc == maxc:\n        return (0.0, l, 0.0)\n    if l <= 0.5:\n        s = rangec / sumc\n    else:\n        s = rangec / (2.0 - maxc - minc)\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, l, s)\n\ndef hls_to_rgb(h, l, s):\n    if s == 0.0:\n        return (l, l, l)\n    if l <= 0.5:\n        m2 = l * (1.0 + s)\n    else:\n        m2 = l + s - l * s\n    m1 = 2.0 * l - m2\n    return (_v(m1, m2, h + ONE_THIRD), _v(m1, m2, h), _v(m1, m2, h - ONE_THIRD))\n\ndef _v(m1, m2, hue):\n    hue = hue % 1.0\n    if hue < ONE_SIXTH:\n        return m1 + (m2 - m1) * hue * 6.0\n    if hue < 0.5:\n        return m2\n    if hue < TWO_THIRD:\n        return m1 + (m2 - m1) * (TWO_THIRD - hue) * 6.0\n    return m1\n\ndef rgb_to_hsv(r, g, b):\n    maxc = max(r, g, b)\n    minc = min(r, g, b)\n    rangec = maxc - minc\n    v = maxc\n    if minc == maxc:\n        return (0.0, 0.0, v)\n    s = rangec / maxc\n    rc = (maxc - r) / rangec\n    gc = (maxc - g) / rangec\n    bc = (maxc - b) / rangec\n    if r == maxc:\n        h = bc - gc\n    elif g == maxc:\n        h = 2.0 + rc - bc\n    else:\n        h = 4.0 + gc - rc\n    h = h / 6.0 % 1.0\n    return (h, s, v)\n\ndef hsv_to_rgb(h, s, v):\n    if s == 0.0:\n        return (v, v, v)\n    i = int(h * 6.0)\n    f = h * 6.0 - i\n    p = v * (1.0 - s)\n    q = v * (1.0 - s * f)\n    t = v * (1.0 - s * (1.0 - f))\n    i = i % 6\n    if i == 0:\n        return (v, t, p)\n    if i == 1:\n        return (q, v, p)\n    if i == 2:\n        return (p, v, t)\n    if i == 3:\n        return (p, q, v)\n    if i == 4:\n        return (t, p, v)\n    if i == 5:\n        return (v, p, q)\n",
+      "baseline_source_sha256": "3683f382412e86a99e76acf8f2bb6c8f3387f5a3cf198a29a1ca66127aeab39e",
+      "imports": [
+        "builtins"
+      ],
+      "nested_any": false,
+      "new_diagnostics": [
+        {
+          "code": "return",
+          "line": 112,
+          "message": "Missing return statement"
+        }
+      ],
+      "no_new_errors": false,
+      "prediction": "builtins.tuple[builtins.tuple, builtins.tuple, builtins.tuple]",
+      "slot": {
+        "class": "global",
+        "function": "hsv_to_rgb",
+        "id": "corpus_colorsys|global|hsv_to_rgb|return",
+        "line": 111,
+        "module": "corpus_colorsys",
+        "selection_hash": "6fe8ca50df1d109977b21a9a20ca3f0e3a570633799151ad08f6ec82382a3bb5",
+        "slot": "return"
+      },
+      "state": "checked",
+      "zero_errors": false
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "module": "corpus_textwrap",
+  "arm": "native",
+  "files": {
+    "predictions.json": "5a7d36791ecef3b07f466ecf15ad07810b7959ebba3e7d135d593a7f5dd8633b",
+    "queries.json": "44aa612c075e3bd38bd920cfc10e43f46cc2794f10d422b79773c854039e9092"
+  }
+}

@@ -1,0 +1,98 @@
+{
+    "corpus_colorsys": {
+        "global": {
+            "rgb_to_yiq": {
+                "r": [
+                    "_typeshed.SupportsSub"
+                ],
+                "g": [],
+                "b": [
+                    "_typeshed.SupportsSub"
+                ],
+                "return": [
+                    "builtins.tuple[_typeshed.SupportsSub, _typeshed.SupportsSub, _typeshed.SupportsAdd]"
+                ]
+            },
+            "yiq_to_rgb": {
+                "y": [
+                    "builtins.float"
+                ],
+                "i": [],
+                "q": [],
+                "return": [
+                    "builtins.tuple[builtins.float, builtins.float, builtins.float]"
+                ]
+            },
+            "rgb_to_hls": {
+                "r": [
+                    "builtins.float"
+                ],
+                "g": [
+                    "builtins.float"
+                ],
+                "b": [
+                    "builtins.float"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.float, builtins.float, builtins.float]"
+                ]
+            },
+            "hls_to_rgb": {
+                "h": [
+                    "builtins.float"
+                ],
+                "l": [
+                    "builtins.float"
+                ],
+                "s": [
+                    "builtins.float"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.float, builtins.float, builtins.float]"
+                ]
+            },
+            "_v": {
+                "m1": [
+                    "numbers.Complex"
+                ],
+                "m2": [
+                    "numbers.Complex"
+                ],
+                "hue": [
+                    "builtins.float"
+                ],
+                "return": [
+                    "numbers.Complex"
+                ]
+            },
+            "rgb_to_hsv": {
+                "r": [
+                    "builtins.float"
+                ],
+                "g": [
+                    "builtins.float"
+                ],
+                "b": [
+                    "builtins.float"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.float, builtins.float, builtins.float]"
+                ]
+            },
+            "hsv_to_rgb": {
+                "h": [
+                    "builtins.tuple"
+                ],
+                "s": [
+                    "builtins.float"
+                ],
+                "v": [
+                    "builtins.tuple"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.tuple, builtins.tuple, builtins.tuple]"
+                ]
+            }
+        }
+    }
+}

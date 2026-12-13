@@ -1,0 +1,545 @@
+{
+    "corpus_difflib": {
+        "global": {
+            "_calculate_ratio": {
+                "matches": [],
+                "length": [
+                    "numbers.Complex"
+                ],
+                "return": [
+                    "builtins.float"
+                ]
+            },
+            "get_close_matches": {
+                "word": [],
+                "possibilities": [
+                    "typing.Iterable[typing.Any]"
+                ],
+                "n": [
+                    "builtins.int"
+                ],
+                "cutoff": [
+                    "builtins.float"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "_keep_original_ws": {
+                "s": [
+                    "typing.Iterable[typing.Any]"
+                ],
+                "tag_s": [
+                    "typing.Iterable[typing.Any]"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "IS_LINE_JUNK": {
+                "line": [],
+                "pat": [
+                    "typing.Callable[[typing.Any], typing.Any]"
+                ],
+                "return": []
+            },
+            "IS_CHARACTER_JUNK": {
+                "ch": [],
+                "ws": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "_format_range_unified": {
+                "start": [
+                    "builtins.int"
+                ],
+                "stop": [
+                    "builtins.int"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "unified_diff": {
+                "a": [
+                    "builtins.str"
+                ],
+                "b": [
+                    "builtins.str"
+                ],
+                "fromfile": [
+                    "builtins.str"
+                ],
+                "tofile": [
+                    "builtins.str"
+                ],
+                "fromfiledate": [
+                    "builtins.str"
+                ],
+                "tofiledate": [
+                    "builtins.str"
+                ],
+                "n": [
+                    "builtins.int"
+                ],
+                "lineterm": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "typing.Generator[builtins.str, typing.Any, typing.Any]"
+                ]
+            },
+            "_format_range_context": {
+                "start": [
+                    "builtins.int"
+                ],
+                "stop": [
+                    "builtins.int"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "context_diff": {
+                "a": [
+                    "builtins.str"
+                ],
+                "b": [
+                    "builtins.str"
+                ],
+                "fromfile": [
+                    "builtins.str"
+                ],
+                "tofile": [
+                    "builtins.str"
+                ],
+                "fromfiledate": [
+                    "builtins.str"
+                ],
+                "tofiledate": [
+                    "builtins.str"
+                ],
+                "n": [
+                    "builtins.int"
+                ],
+                "lineterm": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "typing.Generator[builtins.str, typing.Any, typing.Any]"
+                ]
+            },
+            "_check_types": {
+                "a": [
+                    "_typeshed.SupportsGetItem[builtins.int, builtins.str]"
+                ],
+                "b": [
+                    "_typeshed.SupportsGetItem[builtins.int, builtins.str]"
+                ],
+                "args": [],
+                "return": []
+            },
+            "diff_bytes": {
+                "dfunc": [
+                    "typing.Callable[[builtins.list[typing.Any], builtins.list[typing.Any], builtins.bytes, builtins.bytes, builtins.bytes, builtins.bytes, builtins.int, builtins.bytes], typing.Iterable[builtins.str]]"
+                ],
+                "a": [
+                    "builtins.list[typing.Any]"
+                ],
+                "b": [
+                    "builtins.list[typing.Any]"
+                ],
+                "fromfile": [
+                    "builtins.bytes"
+                ],
+                "tofile": [
+                    "builtins.bytes"
+                ],
+                "fromfiledate": [
+                    "builtins.bytes"
+                ],
+                "tofiledate": [
+                    "builtins.bytes"
+                ],
+                "n": [
+                    "builtins.int"
+                ],
+                "lineterm": [
+                    "builtins.bytes"
+                ],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "ndiff": {
+                "a": [
+                    "builtins.str"
+                ],
+                "b": [
+                    "builtins.str"
+                ],
+                "linejunk": [],
+                "charjunk": [
+                    "typing.Callable[[typing.Any, builtins.str], builtins.bool]"
+                ],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "_mdiff": {
+                "fromlines": [
+                    "builtins.str"
+                ],
+                "tolines": [
+                    "builtins.str"
+                ],
+                "context": [
+                    "builtins.int"
+                ],
+                "linejunk": [],
+                "charjunk": [
+                    "typing.Callable[[typing.Any, builtins.str], builtins.bool]"
+                ],
+                "return": [
+                    "typing.Generator[builtins.tuple[typing.Any, typing.Any, builtins.bool], typing.Any, typing.Any]"
+                ]
+            },
+            "restore": {
+                "delta": [
+                    "typing.Iterable[typing.Sequence[typing.Any]]"
+                ],
+                "which": [],
+                "return": [
+                    "typing.Generator[typing.Sequence[typing.Any], typing.Any, typing.Any]"
+                ]
+            },
+            "_test": {
+                "return": []
+            }
+        },
+        "SequenceMatcher": {
+            "__init__": {
+                "isjunk": [],
+                "a": [
+                    "builtins.str"
+                ],
+                "b": [
+                    "builtins.str"
+                ],
+                "autojunk": [
+                    "builtins.bool"
+                ],
+                "return": []
+            },
+            "set_seqs": {
+                "a": [],
+                "b": [],
+                "return": []
+            },
+            "set_seq1": {
+                "a": [],
+                "return": []
+            },
+            "set_seq2": {
+                "b": [],
+                "return": []
+            },
+            "__chain_b": {
+                "return": []
+            },
+            "find_longest_match": {
+                "alo": [
+                    "builtins.int"
+                ],
+                "ahi": [
+                    "builtins.int"
+                ],
+                "blo": [
+                    "builtins.int"
+                ],
+                "bhi": [
+                    "builtins.int"
+                ],
+                "return": []
+            },
+            "get_matching_blocks": {
+                "return": []
+            },
+            "get_opcodes": {
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "get_grouped_opcodes": {
+                "n": [
+                    "builtins.int"
+                ],
+                "return": [
+                    "typing.Generator[builtins.list[_typeshed.SupportsGetItem[builtins.int, builtins.str]], typing.Any, typing.Any]"
+                ]
+            },
+            "ratio": {
+                "return": [
+                    "builtins.float"
+                ]
+            },
+            "quick_ratio": {
+                "return": [
+                    "builtins.float"
+                ]
+            },
+            "real_quick_ratio": {
+                "return": [
+                    "builtins.float"
+                ]
+            }
+        },
+        "Differ": {
+            "__init__": {
+                "linejunk": [],
+                "charjunk": [],
+                "return": []
+            },
+            "compare": {
+                "a": [
+                    "builtins.str"
+                ],
+                "b": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "_dump": {
+                "tag": [],
+                "x": [
+                    "_typeshed.SupportsGetItem[typing.Any, typing.Any]"
+                ],
+                "lo": [],
+                "hi": [],
+                "return": [
+                    "typing.Generator[builtins.str, typing.Any, typing.Any]"
+                ]
+            },
+            "_plain_replace": {
+                "a": [
+                    "_typeshed.SupportsGetItem[typing.Any, typing.Any]"
+                ],
+                "alo": [
+                    "_typeshed.SupportsSub"
+                ],
+                "ahi": [
+                    "_typeshed.SupportsSub"
+                ],
+                "b": [
+                    "_typeshed.SupportsGetItem[typing.Any, typing.Any]"
+                ],
+                "blo": [
+                    "_typeshed.SupportsSub"
+                ],
+                "bhi": [
+                    "_typeshed.SupportsSub"
+                ],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "_fancy_replace": {
+                "a": [
+                    "_typeshed.SupportsGetItem[builtins.int, typing.Any]"
+                ],
+                "alo": [
+                    "_typeshed.SupportsSub"
+                ],
+                "ahi": [
+                    "_typeshed.SupportsSub"
+                ],
+                "b": [
+                    "_typeshed.SupportsGetItem[builtins.int, typing.Any]"
+                ],
+                "blo": [
+                    "_typeshed.SupportsSub"
+                ],
+                "bhi": [
+                    "_typeshed.SupportsSub"
+                ],
+                "return": [
+                    "typing.Generator[builtins.str, typing.Any, typing.Any]"
+                ]
+            },
+            "_fancy_helper": {
+                "a": [
+                    "_typeshed.SupportsGetItem[builtins.int, typing.Any]"
+                ],
+                "alo": [
+                    "_typeshed.SupportsSub"
+                ],
+                "ahi": [
+                    "_typeshed.SupportsSub"
+                ],
+                "b": [
+                    "_typeshed.SupportsGetItem[builtins.int, typing.Any]"
+                ],
+                "blo": [
+                    "_typeshed.SupportsSub"
+                ],
+                "bhi": [
+                    "_typeshed.SupportsSub"
+                ],
+                "return": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ]
+            },
+            "_qformat": {
+                "aline": [
+                    "builtins.str"
+                ],
+                "bline": [
+                    "builtins.str"
+                ],
+                "atags": [
+                    "typing.Iterable[typing.Any]"
+                ],
+                "btags": [
+                    "typing.Iterable[typing.Any]"
+                ],
+                "return": [
+                    "typing.Generator[builtins.str, typing.Any, typing.Any]"
+                ]
+            }
+        },
+        "HtmlDiff": {
+            "__init__": {
+                "tabsize": [
+                    "builtins.int"
+                ],
+                "wrapcolumn": [],
+                "linejunk": [],
+                "charjunk": [
+                    "typing.Callable[[typing.Any, builtins.str], builtins.bool]"
+                ],
+                "return": []
+            },
+            "make_file": {
+                "fromlines": [
+                    "builtins.str"
+                ],
+                "tolines": [
+                    "builtins.str"
+                ],
+                "fromdesc": [
+                    "builtins.str"
+                ],
+                "todesc": [
+                    "builtins.str"
+                ],
+                "context": [
+                    "builtins.bool"
+                ],
+                "numlines": [
+                    "builtins.int"
+                ],
+                "charset": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "_tab_newline_replace": {
+                "fromlines": [
+                    "builtins.list[builtins.str]"
+                ],
+                "tolines": [
+                    "builtins.list[builtins.str]"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.list[builtins.str], builtins.list[builtins.str]]"
+                ]
+            },
+            "_split_line": {
+                "data_list": [
+                    "typing.MutableSequence[typing.Any]"
+                ],
+                "line_num": [],
+                "text": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "_line_wrapper": {
+                "diffs": [
+                    "typing.Iterable[builtins.tuple[builtins.tuple[builtins.str, builtins.str], builtins.tuple[builtins.str, builtins.str], typing.Any]]"
+                ],
+                "return": [
+                    "typing.Generator[builtins.tuple[builtins.tuple[builtins.str, builtins.str], builtins.tuple[builtins.str, builtins.str], typing.Any], typing.Any, typing.Any]"
+                ]
+            },
+            "_collect_lines": {
+                "diffs": [
+                    "typing.Iterable[builtins.tuple[typing.Iterable[typing.Any], typing.Iterable[typing.Any], typing.Any]]"
+                ],
+                "return": [
+                    "builtins.tuple[typing.MutableSequence[typing.Any], typing.MutableSequence[typing.Any], typing.MutableSequence[typing.Any]]"
+                ]
+            },
+            "_format_line": {
+                "side": [],
+                "flag": [],
+                "linenum": [
+                    "builtins.str"
+                ],
+                "text": [
+                    "types.CodeType"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "_make_prefix": {
+                "return": []
+            },
+            "_convert_flags": {
+                "fromlist": [
+                    "builtins.list[builtins.str]"
+                ],
+                "tolist": [
+                    "builtins.list[builtins.str]"
+                ],
+                "flaglist": [
+                    "builtins.list[builtins.bool]"
+                ],
+                "context": [],
+                "numlines": [
+                    "builtins.int"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.list[builtins.str], builtins.list[builtins.str], builtins.list[builtins.bool], builtins.list[builtins.str], builtins.list[builtins.str]]"
+                ]
+            },
+            "make_table": {
+                "fromlines": [
+                    "builtins.str"
+                ],
+                "tolines": [
+                    "builtins.str"
+                ],
+                "fromdesc": [
+                    "builtins.str"
+                ],
+                "todesc": [
+                    "builtins.str"
+                ],
+                "context": [
+                    "builtins.bool"
+                ],
+                "numlines": [
+                    "builtins.int"
+                ],
+                "return": []
+            }
+        }
+    }
+}

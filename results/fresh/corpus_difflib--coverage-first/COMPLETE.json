@@ -1,0 +1,8 @@
+{
+  "module": "corpus_difflib",
+  "arm": "coverage-first",
+  "files": {
+    "predictions.json": "7e3c2dce54e23b1c38d3c623978196359d5f7b4d66d036e60e5c734fe828fec7",
+    "queries.json": "8b30a470f30d257108ce4602fdbf167f72c18b01559d8f3448a925bfb9c18c2e"
+  }
+}

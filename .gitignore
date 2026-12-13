@@ -1,0 +1,6 @@
+author-code/
+.venv/
+__pycache__/
+sources/*.pdf
+sources/*.png
+sources/paper.txt

@@ -1,0 +1,8 @@
+{
+  "module": "corpus_quopri",
+  "arm": "full-gate",
+  "files": {
+    "predictions.json": "1545e819e65b8101ce4243236ebccfd22a688ce1a783da97fe50c5991ab46588",
+    "queries.json": "e83e9a90916f7a0bfeded87c21d7a4e20fd4f4d832b8edb214766a9f83123eee"
+  }
+}

@@ -1,0 +1,501 @@
+{
+    "corpus_statistics": {
+        "global": {
+            "_sum": {
+                "data": [
+                    "typing.Iterable[typing.Any]"
+                ],
+                "return": [
+                    "builtins.tuple[typing.Any, builtins.int, builtins.int]"
+                ]
+            },
+            "_ss": {
+                "data": [
+                    "typing.Iterable[fractions.Fraction]"
+                ],
+                "c": [
+                    "fractions.Fraction"
+                ],
+                "return": [
+                    "builtins.tuple[typing.Any, fractions.Fraction, fractions.Fraction, fractions.Fraction]"
+                ]
+            },
+            "_isfinite": {
+                "x": [
+                    "decimal.Decimal"
+                ],
+                "return": [
+                    "builtins.bool"
+                ]
+            },
+            "_coerce": {
+                "T": [
+                    "builtins.type"
+                ],
+                "S": [
+                    "builtins.type"
+                ],
+                "return": [
+                    "builtins.type"
+                ]
+            },
+            "_exact_ratio": {
+                "x": [
+                    "builtins.int"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.int, typing.Any]"
+                ]
+            },
+            "_convert": {
+                "value": [
+                    "numbers.Rational"
+                ],
+                "T": [
+                    "builtins.type"
+                ],
+                "return": [
+                    "builtins.float"
+                ]
+            },
+            "_fail_neg": {
+                "values": [
+                    "typing.Iterable[builtins.int]"
+                ],
+                "errmsg": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "typing.Generator[builtins.int, typing.Any, typing.Any]"
+                ]
+            },
+            "_rank": {
+                "data": [
+                    "typing.Iterator[typing.Any]"
+                ],
+                "key": [],
+                "reverse": [
+                    "builtins.bool"
+                ],
+                "ties": [
+                    "builtins.str"
+                ],
+                "start": [
+                    "builtins.int"
+                ],
+                "return": [
+                    "_typeshed.SupportsItemAccess[typing.Any, builtins.int]"
+                ]
+            },
+            "_integer_sqrt_of_frac_rto": {
+                "n": [
+                    "typing.SupportsIndex"
+                ],
+                "m": [
+                    "typing.SupportsIndex"
+                ],
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "_float_sqrt_of_frac": {
+                "n": [
+                    "builtins.int"
+                ],
+                "m": [
+                    "builtins.int"
+                ],
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "_decimal_sqrt_of_frac": {
+                "n": [
+                    "builtins.int"
+                ],
+                "m": [
+                    "numbers.Complex"
+                ],
+                "return": [
+                    "decimal.Decimal"
+                ]
+            },
+            "mean": {
+                "data": [
+                    "typing.Iterable[typing.Any]"
+                ],
+                "return": [
+                    "builtins.float"
+                ]
+            },
+            "fmean": {
+                "data": [
+                    "typing.Generator[typing.Any, typing.Any, typing.Any]"
+                ],
+                "weights": [
+                    "builtins.list[typing.Any]"
+                ],
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "geometric_mean": {
+                "data": [],
+                "return": [
+                    "builtins.float"
+                ]
+            },
+            "harmonic_mean": {
+                "data": [
+                    "builtins.list[decimal.Decimal]"
+                ],
+                "weights": [
+                    "builtins.list[builtins.int]"
+                ],
+                "return": [
+                    "decimal.Decimal"
+                ]
+            },
+            "median": {
+                "data": [
+                    "builtins.list[builtins.int]"
+                ],
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "median_low": {
+                "data": [
+                    "builtins.list[typing.Any]"
+                ],
+                "return": []
+            },
+            "median_high": {
+                "data": [
+                    "builtins.list[typing.Any]"
+                ],
+                "return": []
+            },
+            "median_grouped": {
+                "data": [
+                    "builtins.list[builtins.int]"
+                ],
+                "interval": [
+                    "builtins.int"
+                ],
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "mode": {
+                "data": [],
+                "return": []
+            },
+            "multimode": {
+                "data": [],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "quantiles": {
+                "data": [
+                    "builtins.list[builtins.tuple]"
+                ],
+                "n": [
+                    "builtins.int"
+                ],
+                "method": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "variance": {
+                "data": [
+                    "typing.Iterable[fractions.Fraction]"
+                ],
+                "xbar": [
+                    "fractions.Fraction"
+                ],
+                "return": [
+                    "builtins.float"
+                ]
+            },
+            "pvariance": {
+                "data": [
+                    "typing.Iterable[fractions.Fraction]"
+                ],
+                "mu": [
+                    "fractions.Fraction"
+                ],
+                "return": [
+                    "builtins.float"
+                ]
+            },
+            "stdev": {
+                "data": [
+                    "typing.Iterable[fractions.Fraction]"
+                ],
+                "xbar": [
+                    "fractions.Fraction"
+                ],
+                "return": [
+                    "decimal.Decimal"
+                ]
+            },
+            "pstdev": {
+                "data": [
+                    "typing.Iterable[fractions.Fraction]"
+                ],
+                "mu": [
+                    "fractions.Fraction"
+                ],
+                "return": [
+                    "decimal.Decimal"
+                ]
+            },
+            "_mean_stdev": {
+                "data": [
+                    "typing.Iterable[fractions.Fraction]"
+                ],
+                "return": [
+                    "builtins.tuple[builtins.float, builtins.int]"
+                ]
+            },
+            "covariance": {
+                "x": [
+                    "typing.Collection[builtins.int]"
+                ],
+                "y": [
+                    "typing.Collection[builtins.int]"
+                ],
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "correlation": {
+                "x": [
+                    "builtins.list[builtins.int]"
+                ],
+                "y": [
+                    "builtins.list[builtins.int]"
+                ],
+                "method": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.float"
+                ]
+            },
+            "linear_regression": {
+                "x": [
+                    "builtins.list[builtins.int]"
+                ],
+                "y": [
+                    "typing.Generator[builtins.int, typing.Any, typing.Any]"
+                ],
+                "proportional": [
+                    "builtins.bool"
+                ],
+                "return": []
+            },
+            "_normal_dist_inv_cdf": {
+                "p": [
+                    "builtins.float"
+                ],
+                "mu": [
+                    "_typeshed.SupportsAdd"
+                ],
+                "sigma": [],
+                "return": [
+                    "_typeshed.SupportsAdd"
+                ]
+            }
+        },
+        "NormalDist": {
+            "__init__": {
+                "mu": [
+                    "builtins.float"
+                ],
+                "sigma": [
+                    "builtins.float"
+                ],
+                "return": []
+            },
+            "from_samples": {
+                "data": [
+                    "typing.Iterable[fractions.Fraction]"
+                ],
+                "return": []
+            },
+            "samples": {
+                "n": [],
+                "seed": [],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "pdf": {
+                "x": [
+                    "numbers.Complex"
+                ],
+                "return": [
+                    "builtins.float"
+                ]
+            },
+            "cdf": {
+                "x": [
+                    "numbers.Complex"
+                ],
+                "return": []
+            },
+            "inv_cdf": {
+                "p": [
+                    "builtins.float"
+                ],
+                "return": [
+                    "_typeshed.SupportsAdd"
+                ]
+            },
+            "quantiles": {
+                "n": [
+                    "builtins.int"
+                ],
+                "return": [
+                    "builtins.list[_typeshed.SupportsAdd]"
+                ]
+            },
+            "overlap": {
+                "other": [
+                    "corpus_statistics.NormalDist"
+                ],
+                "return": [
+                    "builtins.float"
+                ]
+            },
+            "zscore": {
+                "x": [
+                    "numbers.Complex"
+                ],
+                "return": [
+                    "numbers.Complex"
+                ]
+            },
+            "mean": {
+                "return": []
+            },
+            "median": {
+                "return": []
+            },
+            "mode": {
+                "return": []
+            },
+            "stdev": {
+                "return": []
+            },
+            "variance": {
+                "return": []
+            },
+            "__add__": {
+                "x1": [
+                    "corpus_statistics.NormalDist"
+                ],
+                "x2": [
+                    "builtins.float"
+                ],
+                "return": [
+                    "corpus_statistics.NormalDist"
+                ]
+            },
+            "__sub__": {
+                "x1": [
+                    "corpus_statistics.NormalDist"
+                ],
+                "x2": [
+                    "builtins.float"
+                ],
+                "return": [
+                    "corpus_statistics.NormalDist"
+                ]
+            },
+            "__mul__": {
+                "x1": [
+                    "corpus_statistics.NormalDist"
+                ],
+                "x2": [],
+                "return": [
+                    "corpus_statistics.NormalDist"
+                ]
+            },
+            "__truediv__": {
+                "x1": [
+                    "corpus_statistics.NormalDist"
+                ],
+                "x2": [
+                    "builtins.float"
+                ],
+                "return": [
+                    "corpus_statistics.NormalDist"
+                ]
+            },
+            "__pos__": {
+                "x1": [
+                    "corpus_statistics.NormalDist"
+                ],
+                "return": [
+                    "corpus_statistics.NormalDist"
+                ]
+            },
+            "__neg__": {
+                "x1": [
+                    "corpus_statistics.NormalDist"
+                ],
+                "return": [
+                    "corpus_statistics.NormalDist"
+                ]
+            },
+            "__rsub__": {
+                "x1": [
+                    "corpus_statistics.NormalDist"
+                ],
+                "x2": [
+                    "corpus_statistics.NormalDist"
+                ],
+                "return": [
+                    "corpus_statistics.NormalDist"
+                ]
+            },
+            "__eq__": {
+                "x1": [
+                    "corpus_statistics.NormalDist"
+                ],
+                "x2": [
+                    "corpus_statistics.NormalDist"
+                ],
+                "return": []
+            },
+            "__hash__": {
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "__repr__": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__getstate__": {
+                "return": [
+                    "builtins.tuple[typing.Any, typing.Any]"
+                ]
+            },
+            "__setstate__": {
+                "state": [
+                    "builtins.tuple[typing.Any, typing.Any]"
+                ],
+                "return": []
+            }
+        }
+    }
+}

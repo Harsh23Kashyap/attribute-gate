@@ -1,0 +1,19 @@
+COMPLETE MODULE ARM corpus_textwrap native 24 selected slots
+COMPLETE MODULE ARM corpus_textwrap coverage-first 24 selected slots
+COMPLETE MODULE ARM corpus_textwrap full-gate 24 selected slots
+COMPLETE MODULE ARM corpus_shlex native 17 selected slots
+COMPLETE MODULE ARM corpus_shlex coverage-first 17 selected slots
+COMPLETE MODULE ARM corpus_shlex full-gate 17 selected slots
+COMPLETE MODULE ARM corpus_colorsys native 11 selected slots
+COMPLETE MODULE ARM corpus_colorsys coverage-first 11 selected slots
+COMPLETE MODULE ARM corpus_colorsys full-gate 11 selected slots
+COMPLETE MODULE ARM corpus_quopri native 11 selected slots
+COMPLETE MODULE ARM corpus_quopri coverage-first 11 selected slots
+COMPLETE MODULE ARM corpus_quopri full-gate 11 selected slots
+COMPLETE MODULE ARM corpus_difflib native 64 selected slots
+COMPLETE MODULE ARM corpus_difflib coverage-first 64 selected slots
+COMPLETE MODULE ARM corpus_difflib full-gate 64 selected slots
+COMPLETE MODULE ARM corpus_statistics native 65 selected slots
+COMPLETE MODULE ARM corpus_statistics coverage-first 65 selected slots
+COMPLETE MODULE ARM corpus_statistics full-gate 65 selected slots
+STUDY COMPLETE 90 scientific JSON files

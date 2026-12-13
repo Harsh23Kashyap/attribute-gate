@@ -1,0 +1,147 @@
+[2026-12-13 14:32:29,900 client.py get_class_definition_without_resolving_typing_self():902]ERROR: typing.Protocol is not actually a class. Returning empty class definition.
+[2026-12-13 14:32:29,910 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,910 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,910 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,910 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,910 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,910 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,910 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,910 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,910 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,910 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,910 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,910 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,910 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,912 class_query.py initialize_class_query_database():127]WARNING: {<class 'object'>}
+[2026-12-13 14:32:29,912 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'object'>
+[2026-12-13 14:32:29,912 class_query.py initialize_class_query_database():127]WARNING: {<class 'corpus_textwrap.TextWrapper'>, <class 're.Scanner'>, <enum 'Enum'>, <class 'BaseException'>, <class 'int'>, <class 're.Match'>, <class 're.Pattern'>}
+[2026-12-13 14:32:29,912 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 'corpus_textwrap.TextWrapper'>
+[2026-12-13 14:32:29,912 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 're.Scanner'>
+[2026-12-13 14:32:29,912 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <enum 'Enum'>
+[2026-12-13 14:32:29,912 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'BaseException'>
+[2026-12-13 14:32:29,912 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'int'>
+[2026-12-13 14:32:29,912 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 're.Match'>
+[2026-12-13 14:32:29,912 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 're.Pattern'>
+[2026-12-13 14:32:29,912 class_query.py initialize_class_query_database():127]WARNING: {<enum 'ReprEnum'>, <class 'Exception'>, <flag 'Flag'>, <flag 'IntFlag'>}
+[2026-12-13 14:32:29,913 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <enum 'ReprEnum'>
+[2026-12-13 14:32:29,913 class_query.py initialize_class_query_database():134]WARNING: Excluded runtime class <class 'Exception'>
+[2026-12-13 14:32:29,913 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <flag 'Flag'>
+[2026-12-13 14:32:29,914 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <flag 'IntFlag'>
+[2026-12-13 14:32:29,914 class_query.py initialize_class_query_database():127]WARNING: {<class 're.error'>, <flag 'RegexFlag'>}
+[2026-12-13 14:32:29,914 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <class 're.error'>
+[2026-12-13 14:32:29,915 class_query.py initialize_class_query_database():141]WARNING: Adding runtime class <flag 'RegexFlag'>
+[2026-12-13 14:32:29,932 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,932 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,932 client.py get_class_definition_without_resolving_typing_self():902]ERROR: typing.Generic is not actually a class. Returning empty class definition.
+[2026-12-13 14:32:29,933 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: map :: __new__!
+[2026-12-13 14:32:29,933 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,933 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,933 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,933 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,934 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `width` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `initial_indent` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `subsequent_indent` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `expand_tabs` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `replace_whitespace` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `fix_sentence_endings` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `break_long_words` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `drop_whitespace` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `break_on_hyphens` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `tabsize` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `max_lines` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `placeholder` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `expand_tabs` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,941 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `tabsize` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,942 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `replace_whitespace` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,942 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `break_on_hyphens` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,942 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `break_long_words` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,942 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `break_on_hyphens` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,942 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `rfind` in class <class 'collections.abc.Sized'>!
+[2026-12-13 14:32:29,943 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `width` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,943 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `width` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,944 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `max_lines` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,944 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `max_lines` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,944 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `subsequent_indent` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,944 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `initial_indent` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,944 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `placeholder` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,944 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `width` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,944 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `subsequent_indent` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,944 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `initial_indent` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,944 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `width` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,944 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `drop_whitespace` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,945 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Protocol within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,945 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,945 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,945 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,946 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: map :: __new__!
+[2026-12-13 14:32:29,946 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `drop_whitespace` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,946 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `max_lines` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,946 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `max_lines` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,946 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `drop_whitespace` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,946 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `append` in class <class 'collections.abc.Sized'>!
+[2026-12-13 14:32:29,953 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `placeholder` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,953 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `append` in class <class 'collections.abc.Iterable'>!
+[2026-12-13 14:32:29,953 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `placeholder` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,953 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `append` in class <class 'collections.abc.Sized'>!
+[2026-12-13 14:32:29,953 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `placeholder` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,953 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `width` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,953 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `placeholder` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,953 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `append` in class <class 'collections.abc.Sized'>!
+[2026-12-13 14:32:29,953 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `placeholder` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,954 get_attribute_access_result.py get_attribute_access_result():109]ERROR: Cannot access attribute `fix_sentence_endings` in class <class 'corpus_textwrap.TextWrapper'>!
+[2026-12-13 14:32:29,955 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,956 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,956 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Generic within the class itself. Returning empty class definition.
+[2026-12-13 14:32:29,956 handle_function_call.py handle_external_function():468]ERROR: Failed to retrieve Typeshed stubs for external function builtins :: enumerate :: __new__!
+[2026-12-13 14:32:29,964 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:29,965 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:32:29,965 client.py get_class_definition_without_resolving_typing_self():902]ERROR: typing.Any is not actually a class. Returning empty class definition.
+[2026-12-13 14:32:29,965 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:32:29,987 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:29,988 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:32:29,988 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:29,990 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:29,990 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:32:29,990 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:29,993 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class re.Pattern!
+[2026-12-13 14:32:29,995 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class re.Pattern!
+[2026-12-13 14:32:29,997 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:30,000 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class _typeshed.SupportsAdd!
+[2026-12-13 14:32:30,002 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class _typeshed.SupportsAdd!
+[2026-12-13 14:32:30,002 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:32:30,002 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:32:30,002 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:30,002 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:32:30,002 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:30,003 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:30,003 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:32:30,004 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:32:30,004 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:32:30,004 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:32:30,004 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:32:30,004 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.bool!
+[2026-12-13 14:32:30,004 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:32:30,004 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:32:30,004 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:32:30,004 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:30,007 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:30,010 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:30,010 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:32:30,010 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:32:30,010 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:32:30,010 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:32:30,048 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:32:30,086 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:30,086 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:32:30,086 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:32:30,090 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:32:30,135 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:30,172 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:32:30,172 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.int!
+[2026-12-13 14:32:30,172 client.py get_class_definition_without_resolving_typing_self():881]ERROR: Attempting to get the definition of typing.Any within the class itself. Returning empty class definition.
+[2026-12-13 14:32:30,172 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class typing.Any!
+[2026-12-13 14:32:30,203 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:30,207 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:30,225 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!
+[2026-12-13 14:32:30,225 get_relation_sets_of_type_parameters.py get_relation_sets_of_type_parameters():133]ERROR: Unknown semantics of subscribed class builtins.str!

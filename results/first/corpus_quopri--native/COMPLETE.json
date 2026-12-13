@@ -1,0 +1,8 @@
+{
+  "module": "corpus_quopri",
+  "arm": "native",
+  "files": {
+    "predictions.json": "faca3c14d5b1092d183ef30821911f23c02a888a6e31b0b319bb18d4a152c7b8",
+    "queries.json": "cdebe06bdcdc28f47e23934b6e793242cfbeffd3abcc1906d49dab34cc2cb27d"
+  }
+}

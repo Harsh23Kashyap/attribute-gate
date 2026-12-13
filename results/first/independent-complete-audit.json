@@ -1,0 +1,29 @@
+{
+  "selected_slots": 192,
+  "arm_slot_records": 576,
+  "query_calls": 980,
+  "independent_score_values": 45087,
+  "independent_decimal_precision": 80,
+  "module_arm_counts": {
+    "corpus_textwrap/native": 24,
+    "corpus_textwrap/coverage-first": 24,
+    "corpus_textwrap/full-gate": 24,
+    "corpus_shlex/native": 17,
+    "corpus_shlex/coverage-first": 17,
+    "corpus_shlex/full-gate": 17,
+    "corpus_colorsys/native": 11,
+    "corpus_colorsys/coverage-first": 11,
+    "corpus_colorsys/full-gate": 11,
+    "corpus_quopri/native": 11,
+    "corpus_quopri/coverage-first": 11,
+    "corpus_quopri/full-gate": 11,
+    "corpus_difflib/native": 64,
+    "corpus_difflib/coverage-first": 64,
+    "corpus_difflib/full-gate": 64,
+    "corpus_statistics/native": 65,
+    "corpus_statistics/coverage-first": 65,
+    "corpus_statistics/full-gate": 65
+  },
+  "frozen_source_checks": true,
+  "annotation_AST_and_diagnostic_checks": true
+}

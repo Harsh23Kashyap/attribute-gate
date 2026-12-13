@@ -1,0 +1,111 @@
+{
+    "corpus_shlex": {
+        "global": {
+            "split": {
+                "s": [
+                    "builtins.str"
+                ],
+                "comments": [
+                    "builtins.bool"
+                ],
+                "posix": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "builtins.list[typing.Any]"
+                ]
+            },
+            "join": {
+                "split_command": [
+                    "typing.Iterable[typing.Any]"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "quote": {
+                "s": [
+                    "types.CodeType"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "_print_tokens": {
+                "lexer": [
+                    "corpus_shlex.shlex"
+                ],
+                "return": []
+            }
+        },
+        "shlex": {
+            "__init__": {
+                "instream": [
+                    "builtins.str"
+                ],
+                "infile": [],
+                "posix": [
+                    "builtins.bool"
+                ],
+                "punctuation_chars": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "punctuation_chars": {
+                "return": []
+            },
+            "push_token": {
+                "tok": [
+                    "builtins.object"
+                ],
+                "return": []
+            },
+            "push_source": {
+                "newstream": [
+                    "builtins.str"
+                ],
+                "newfile": [],
+                "return": []
+            },
+            "pop_source": {
+                "return": []
+            },
+            "get_token": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "read_token": {
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "sourcehook": {
+                "newfile": [
+                    "typing.Sequence[builtins.str]"
+                ],
+                "return": [
+                    "builtins.tuple[typing.Sequence[builtins.str], typing.Any]"
+                ]
+            },
+            "error_leader": {
+                "infile": [],
+                "lineno": [],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "__iter__": {
+                "return": [
+                    "corpus_shlex.shlex"
+                ]
+            },
+            "__next__": {
+                "return": [
+                    "builtins.str"
+                ]
+            }
+        }
+    }
+}

@@ -1,0 +1,46 @@
+{
+  "scope": "Local execution history retained separately. These are local provenance IDs, not public commits.",
+  "history": [
+    {
+      "local_commit": "83a207533897357e580d00e728137f21ea79cebb",
+      "committed": "2026-12-13T14:24:23+05:30",
+      "subject": "Record QuAC full paper reading and source implementation intake"
+    },
+    {
+      "local_commit": "a4231059c51a69587ff9b7b928b9717403e4363a",
+      "committed": "2026-12-13T14:29:02+05:30",
+      "subject": "Freeze real standard-library cohort and attribute coverage comparison before scoring"
+    },
+    {
+      "local_commit": "ef3dc83c8a4f45d54458df4d32b75e729f9234f9",
+      "committed": "2026-12-13T14:31:49+05:30",
+      "subject": "Freeze native policy wrappers and independent score and annotation checkers"
+    },
+    {
+      "local_commit": "ebc77aac13323ceef18911d32cd9c531fa1c8fac",
+      "committed": "2026-12-13T14:32:29+05:30",
+      "subject": "Validate annotation insertion and checker diagnostics on separate authored controls"
+    },
+    {
+      "local_commit": "177bd337e79011f92e0944dd6434cad732331398",
+      "committed": "2026-12-13T14:33:36+05:30",
+      "subject": "Add complete-cohort audit and declared outcome summaries without reading results"
+    },
+    {
+      "local_commit": "f53ffb66b6610cfe2698dd51ccc6509632e9e639",
+      "committed": "2026-12-13T14:36:01+05:30",
+      "subject": "Require equal candidate databases across policies before interpreting outcomes"
+    },
+    {
+      "local_commit": "420615e6babed4ebf876f8098a669b4a049c96a0",
+      "committed": "2026-12-13T14:55:28+05:30",
+      "subject": "Record independently checked native policy study and fresh execution"
+    },
+    {
+      "local_commit": "d7293abced949998013e67bbe549d1197ebd676e",
+      "committed": "2026-12-13T14:55:28+05:30",
+      "subject": "Build source-bound annotation review bench with evidence export"
+    }
+  ],
+  "excluded": "Full paper text/PDF, separate author checkout, virtual environment and private QA."
+}

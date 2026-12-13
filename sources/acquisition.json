@@ -1,0 +1,9 @@
+{
+  "url": "https://www.carolemieux.com/quac_oopsla_2024.pdf",
+  "bytes": 1073581,
+  "sha256": "0dbe46a44f6d005d73d406987a33adff2553797f51164b4cde7b52fb2919aa55",
+  "date": "2026-12-13",
+  "read_status": "not_yet_full_local_read",
+  "paper": "QuAC: Quick Attribute-Centric Type Inference for Python",
+  "publication": "OOPSLA2024"
+}

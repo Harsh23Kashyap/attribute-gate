@@ -1,0 +1,60 @@
+{
+  "paper": "QuAC: Quick Attribute-Centric Type Inference for Python",
+  "url": "https://www.carolemieux.com/quac_oopsla_2024.pdf",
+  "pages": 30,
+  "physical_layout_lines": 1748,
+  "read_intervals": [
+    [
+      1,
+      290
+    ],
+    [
+      291,
+      580
+    ],
+    [
+      581,
+      870
+    ],
+    [
+      871,
+      1160
+    ],
+    [
+      1161,
+      1450
+    ],
+    [
+      1451,
+      1748
+    ]
+  ],
+  "coverage": "full prose, algorithms1-3, equations1-2, all11tables, bothfigurecaptions, discussion/threats/references/acknowledgments",
+  "visual_pages": [
+    9,
+    11
+  ],
+  "visual_limits": "not every pixel of all tables/figures audited",
+  "author_repository": "https://github.com/jifengwu2k/quac",
+  "author_revision": "148886944fb193ed0d061a58b2db8c812479319a",
+  "author_files_read": [
+    "README.md",
+    "requirements.txt",
+    "quac/class_query.py:1-234",
+    "quac/main.py:1-160",
+    "quac/main.py:161-357",
+    "quac/type_inference.py:1-398",
+    "quac/get_attributes_in_runtime_class.py:complete",
+    "quac/ignored_attributes.py:complete",
+    "quac/get_unwrapped_constructor.py:complete",
+    "quac/query_result_dict.py:complete",
+    "quac/static_import_analysis/__init__.py:complete",
+    "quac/static_import_analysis/get_functions_and_classes_in_ast_module.py:complete",
+    "quac/static_import_analysis/generate_ast_arg.py:complete",
+    "quac/get_parameters.py:complete",
+    "quac/get_function_definitions_to_parameters_name_parameter_mappings_and_return_values.py:complete"
+  ],
+  "author_coverage_limits": "Relevant main/inference/query paths read; many other implementation modules not fully read. Native example compatibility preflight started separately; cohort not scored.",
+  "author_code_executed": false,
+  "full_replication_package": "Zenodo13367665,v6,1.7GB;metadata inspected,notdownloaded"
+}

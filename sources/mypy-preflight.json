@@ -1,0 +1,82 @@
+{
+  "good": {
+    "slot": {
+      "module": "corpus_fixture",
+      "class": "global",
+      "function": "trim",
+      "slot": "x",
+      "id": "authored-preflight"
+    },
+    "prediction": "builtins.str",
+    "state": "checked",
+    "new_diagnostics": [],
+    "imports": [
+      "builtins"
+    ],
+    "baseline": {
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": "",
+      "diagnostics": []
+    },
+    "annotated": {
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": "",
+      "diagnostics": []
+    },
+    "no_new_errors": true,
+    "zero_errors": true,
+    "baseline_source": "import builtins\n\ndef trim(x):\n    return x.strip()\n",
+    "annotated_source": "import builtins\n\ndef trim(x: builtins.str):\n    return x.strip()\n",
+    "baseline_source_sha256": "0c647dc28133c6201bf632594c6e50cf37d9c57b67914fd39fd3372d92237b88",
+    "annotated_source_sha256": "cb9f5a4e04f2231c7708f4fe18dfe531f0260a590b77bbdb706da78f55bd77ac",
+    "nested_any": false
+  },
+  "bad": {
+    "slot": {
+      "module": "corpus_fixture",
+      "class": "global",
+      "function": "trim",
+      "slot": "x",
+      "id": "authored-preflight"
+    },
+    "prediction": "builtins.int",
+    "state": "checked",
+    "new_diagnostics": [
+      {
+        "line": 4,
+        "message": "\"int\" has no attribute \"strip\"",
+        "code": "attr-defined"
+      }
+    ],
+    "imports": [
+      "builtins"
+    ],
+    "baseline": {
+      "exit_status": 0,
+      "stdout": "",
+      "stderr": "",
+      "diagnostics": []
+    },
+    "annotated": {
+      "exit_status": 1,
+      "stdout": "<module.py>:4: error: \"int\" has no attribute \"strip\"  [attr-defined]\n",
+      "stderr": "",
+      "diagnostics": [
+        {
+          "line": 4,
+          "message": "\"int\" has no attribute \"strip\"",
+          "code": "attr-defined"
+        }
+      ]
+    },
+    "no_new_errors": false,
+    "zero_errors": false,
+    "baseline_source": "import builtins\n\ndef trim(x):\n    return x.strip()\n",
+    "annotated_source": "import builtins\n\ndef trim(x: builtins.int):\n    return x.strip()\n",
+    "baseline_source_sha256": "0c647dc28133c6201bf632594c6e50cf37d9c57b67914fd39fd3372d92237b88",
+    "annotated_source_sha256": "6e2c46885cda54324888308607756d8c6ace665fb8b65519817eb2df58cfa193",
+    "nested_any": false
+  }
+}

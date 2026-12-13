@@ -1,0 +1,77 @@
+{
+    "corpus_quopri": {
+        "global": {
+            "needsquoting": {
+                "c": [],
+                "quotetabs": [],
+                "header": [],
+                "return": []
+            },
+            "quote": {
+                "c": [],
+                "return": []
+            },
+            "encode": {
+                "input": [
+                    "typing.IO"
+                ],
+                "output": [
+                    "_typeshed.SupportsWrite"
+                ],
+                "quotetabs": [],
+                "header": [
+                    "builtins.bool"
+                ],
+                "return": []
+            },
+            "encodestring": {
+                "s": [],
+                "quotetabs": [
+                    "builtins.bool"
+                ],
+                "header": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "builtins.bytes"
+                ]
+            },
+            "decode": {
+                "input": [
+                    "typing.IO"
+                ],
+                "output": [
+                    "_typeshed.SupportsWrite"
+                ],
+                "header": [
+                    "builtins.bool"
+                ],
+                "return": []
+            },
+            "decodestring": {
+                "s": [],
+                "header": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "builtins.bytes"
+                ]
+            },
+            "ishex": {
+                "c": [],
+                "return": []
+            },
+            "unhex": {
+                "s": [
+                    "typing.Iterable[typing.Any]"
+                ],
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "main": {
+                "return": []
+            }
+        }
+    }
+}

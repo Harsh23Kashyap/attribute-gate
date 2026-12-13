@@ -1,0 +1,18 @@
+{
+  "author_revision": "148886944fb193ed0d061a58b2db8c812479319a",
+  "files": {
+    "analysis/run_study.py": "65ccffcecf996aadbba0982231eeaea624906769c5e6f8f15049fd3836724a9a",
+    "analysis/prepare_inputs.py": "73c37a524841426b7cf68b923254f35aed3fac9949fa3b1d320b5b48a2e7891c",
+    "analysis/check_annotations.py": "8a465bd2ee5152bd4c6063921819b45aff2584ffaa1d7233478be76d1efcb4e0",
+    "analysis/check_queries.py": "abd86a535f31c9e713cf1f2268aed0760a146747a30dc18eb91dd39a6581e207",
+    "analysis/run_native.py": "993c53d796310e65eb6e5a399a6cfe2edf3d2db089f56349a6e8c1b8d3527303",
+    "analysis/evaluate.py": "615557f5c0858638a55be16c4e2c311bc8b7c4e90ce7da5cd85cae7cbcdaea14",
+    "analysis/preflight.py": "d0f65b393cd96f4a9d1189c6ebed9cdf163bca6b9448b0ca74a24998aad27f83",
+    "sources/environment-lock.txt": "561db7ab4389f8e240362e4ca7b221dfeb82c0335de22cac151d604d17c758a1",
+    "PROTOCOL.md": "5c4abd6495851566995130459a52d436306c46310d4cb60f504d0beea22e5ffd",
+    "inputs/INPUT_FREEZE.json": "bb1e9395a2fc1e753c5111c2fb050fa8da739e02133a8c8c9e14b651413bf634"
+  },
+  "hash_seed": "0",
+  "cohort_not_executed": true,
+  "pre_cohort_annotation_preflight": "sources/mypy-preflight.json"
+}

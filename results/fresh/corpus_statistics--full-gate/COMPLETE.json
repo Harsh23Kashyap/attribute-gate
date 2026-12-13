@@ -1,0 +1,8 @@
+{
+  "module": "corpus_statistics",
+  "arm": "full-gate",
+  "files": {
+    "predictions.json": "d091f0fc163a6104a300b2531a0a47b315a0315effec66f1bf48d3dfd564bd72",
+    "queries.json": "53ed2458c508e927d2a299676e55f262c138f130491d1fed5cd22eafd998d322"
+  }
+}

@@ -1,0 +1,85 @@
+{
+    "corpus_quopri": {
+        "global": {
+            "needsquoting": {
+                "c": [
+                    "builtins.str"
+                ],
+                "quotetabs": [],
+                "header": [],
+                "return": []
+            },
+            "quote": {
+                "c": [
+                    "builtins.str"
+                ],
+                "return": [
+                    "builtins.str"
+                ]
+            },
+            "encode": {
+                "input": [
+                    "_typeshed.SupportsRead"
+                ],
+                "output": [
+                    "_typeshed.SupportsWrite"
+                ],
+                "quotetabs": [],
+                "header": [
+                    "builtins.bool"
+                ],
+                "return": []
+            },
+            "encodestring": {
+                "s": [],
+                "quotetabs": [
+                    "builtins.bool"
+                ],
+                "header": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "builtins.bytes"
+                ]
+            },
+            "decode": {
+                "input": [
+                    "_typeshed.SupportsRead"
+                ],
+                "output": [
+                    "_typeshed.SupportsWrite"
+                ],
+                "header": [
+                    "builtins.bool"
+                ],
+                "return": []
+            },
+            "decodestring": {
+                "s": [],
+                "header": [
+                    "builtins.bool"
+                ],
+                "return": [
+                    "builtins.bytes"
+                ]
+            },
+            "ishex": {
+                "c": [
+                    "builtins.str"
+                ],
+                "return": []
+            },
+            "unhex": {
+                "s": [
+                    "typing.Iterable[builtins.str]"
+                ],
+                "return": [
+                    "builtins.int"
+                ]
+            },
+            "main": {
+                "return": []
+            }
+        }
+    }
+}

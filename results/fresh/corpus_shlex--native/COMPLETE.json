@@ -1,0 +1,8 @@
+{
+  "module": "corpus_shlex",
+  "arm": "native",
+  "files": {
+    "predictions.json": "422124bd2f15fb1dac31a723b96399737d00d335ce6983719e74284cce40f9a1",
+    "queries.json": "f5a242123cfa9c57ae71bba934df2daca6f7f049ff8f438953c879a584ed2b3f"
+  }
+}
