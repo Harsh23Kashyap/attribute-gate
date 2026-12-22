@@ -9,8 +9,12 @@
       content="Inspect native QuAC type suggestions, attribute filtering and real checker evidence on pinned Python source."
     />
     <title>Attribute Gate — review a type before rejecting it</title>
-    <link rel="stylesheet" href="style.css?v=1" />
-    <script defer src="app.js?v=1"></script>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%274%27 fill=%27%23285293%27/%3E%3Cpath d=%27M11 6H7v7l-3 3 3 3v7h4m10-20h4v7l3 3-3 3v7h-4%27 fill=%27none%27 stroke=%27%23fcfcfd%27 stroke-width=%272%27/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css?v=2" />
+    <script defer src="app.js?v=2"></script>
   </head>
   <body>
     <a class="skip" href="#bench">Skip to annotation review</a>
@@ -56,7 +60,9 @@
         </div>
         <div class="margin-note">
           <p class="folio">The trade-off</p>
-          <p class="large-number">−28<span>quiet-checker suggestions</span></p>
+          <p class="large-number">
+            −28<span>suggestions without new errors</span>
+          </p>
           <p class="small">
             One gain, 29 losses, 162 ties. The single gain contains
             <code>Any</code>; a quiet checker is not proof of a precise type.
@@ -144,7 +150,12 @@
                 <p id="outcome" class="outcome" role="status"></p>
                 <p id="baseline" class="small"></p>
                 <p id="any-warning" class="warning" hidden></p>
-                <div id="diagnostics"></div>
+                <div
+                  id="diagnostics"
+                  tabindex="0"
+                  role="region"
+                  aria-label="New checker diagnostics"
+                ></div>
                 <p id="decision-status" class="small"></p>
                 <button id="export" class="primary">Export this review</button>
                 <p id="export-status" class="small" role="status"></p>
@@ -169,15 +180,27 @@
                 <p id="step-status" class="small" role="status"></p>
               </div>
               <div>
-                <svg
-                  id="flow"
-                  viewBox="0 0 650 130"
-                  role="img"
-                  aria-label="Recorded review stages: source, attribute evidence, suggestion, checker"
-                ></svg>
+                <div
+                  class="chart-pan"
+                  tabindex="0"
+                  role="region"
+                  aria-label="Review stages, scroll horizontally when needed"
+                >
+                  <svg
+                    id="flow"
+                    viewBox="0 0 650 130"
+                    role="img"
+                    aria-label="Recorded review stages: source, attribute evidence, suggestion, checker"
+                  ></svg>
+                </div>
                 <div id="attributes" class="attribute-list"></div>
                 <p id="query-status" class="small"></p>
-                <div class="table-wrap" tabindex="0" role="region" aria-label="Evidence comparison table">
+                <div
+                  class="table-wrap"
+                  tabindex="0"
+                  role="region"
+                  aria-label="Ranked class candidates"
+                >
                   <table id="candidates">
                     <caption>
                       First six retained or native-ranked class candidates
@@ -197,7 +220,12 @@
             </div>
             <details>
               <summary>All three saved outcomes</summary>
-              <div class="table-wrap" tabindex="0" role="region" aria-label="Evidence comparison table">
+              <div
+                class="table-wrap"
+                tabindex="0"
+                role="region"
+                aria-label="All three saved policy outcomes"
+              >
                 <table>
                   <caption>
                     Same input slot, separate native executions
@@ -244,18 +272,30 @@
           typing unresolved.
         </p>
         <figure>
-          <svg
-            id="pairs"
-            viewBox="0 0 900 310"
-            role="img"
-            aria-label="192 paired slots: one gain, 29 losses and 162 ties for the full gate versus native QuAC"
-          ></svg>
+          <div
+            class="chart-pan"
+            tabindex="0"
+            role="region"
+            aria-label="Paired slot chart, scroll horizontally when needed"
+          >
+            <svg
+              id="pairs"
+              viewBox="0 0 900 310"
+              role="img"
+              aria-label="192 paired slots: one gain, 29 losses and 162 ties for the full gate versus native QuAC"
+            ></svg>
+          </div>
           <figcaption>
             All 192 fixed slots. A gain or loss means a change in the registered
             no-new-diagnostic criterion, not human-validated correctness.
           </figcaption>
         </figure>
-        <div class="table-wrap" tabindex="0" role="region" aria-label="Evidence comparison table">
+        <div
+          class="table-wrap"
+          tabindex="0"
+          role="region"
+          aria-label="Complete policy totals"
+        >
           <table>
             <caption>
               First frozen run, all policies share 192 selected slots

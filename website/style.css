@@ -696,4 +696,31 @@ textarea {
     overflow: visible;
   }
 }
-.attribute-list { align-items: flex-start; }
+.attribute-list {
+  align-items: flex-start;
+}
+
+.chart-pan {
+  overflow: auto;
+  min-width: 0;
+}
+#flow {
+  min-width: 650px;
+}
+#pairs {
+  min-width: 750px;
+}
+.large-text #flow {
+  min-width: 812.5px;
+}
+.large-text #pairs {
+  min-width: 937.5px;
+}
+@media (max-width: 600px) {
+  #flow {
+    min-width: 320px;
+  }
+  .large-text #flow {
+    min-width: 400px;
+  }
+}

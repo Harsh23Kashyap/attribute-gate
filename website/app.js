@@ -302,7 +302,7 @@ function drawFlow() {
           x: narrow ? 64 : x,
           y: narrow ? y + 6 : 100,
           "text-anchor": narrow ? "start" : "middle",
-          "font-size": narrow ? 18 : 13,
+          "font-size": narrow ? 18 : 14,
           fill: "var(--ink)",
         },
         stages[i],
@@ -395,6 +395,7 @@ document.querySelectorAll("[name=policy]").forEach(
     }),
 );
 $("#query").onchange = () => {
+  stop();
   queryIndex = Number($("#query").value);
   renderQuery();
 };
@@ -402,12 +403,15 @@ $("#step").onclick = () => {
   stop();
   step();
 };
-$("#play").onclick = () => {
+$("#play").onclick = (event) => {
   if (timer !== null) {
     stop();
     return;
   }
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  if (
+    event.detail === 0 ||
+    matchMedia("(prefers-reduced-motion: reduce)").matches
+  ) {
     step();
     return;
   }
@@ -431,6 +435,7 @@ new IntersectionObserver((e) => {
 matchMedia("(prefers-reduced-motion: reduce)").addEventListener("change", stop);
 $("#review-open").onclick = () => {
   if (!data) return;
+  stop();
   const r = reviews[data.slot.id] || { decision: "hold", note: "" };
   $("#decision").value = r.decision;
   $("#note").value = r.note;
@@ -450,6 +455,8 @@ $("#save").onclick = () => {
   saved();
 };
 $("#export").onclick = () => {
+  if (!data) return;
+  stop();
   const review = {
     project: "Attribute Gate",
     research_revision: study.research_revision,
@@ -517,8 +524,15 @@ async function init() {
     $("#app").hidden = false;
     filter();
   } catch (e) {
-    $("#loading").textContent =
-      `Study index unavailable (${e.message}). Reload to retry. No result is shown.`;
+    $("#loading").replaceChildren();
+    const message = element(
+      "p",
+      {},
+      `Study index unavailable (${e.message}). No result is shown.`,
+    );
+    const retry = element("button", {}, "Retry study index");
+    retry.onclick = init;
+    $("#loading").append(message, retry);
   }
 }
 init();
